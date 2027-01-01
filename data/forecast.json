@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T18:47:43.119Z",
-  "modelDate": "2026-12-31",
-  "runDate": "Dec 31, 2026",
+  "generatedAt": "2027-01-01T18:52:49.091Z",
+  "modelDate": "2027-01-01",
+  "runDate": "Jan 1, 2027",
   "updateTime": "around 6:20 AM Central",
   "settings": {
     "simulations": 40000,
     "safeDemSeats": 34,
     "demControlThreshold": 51,
-    "runDate": "Dec 31, 2026",
+    "runDate": "Jan 1, 2027",
     "electionDate": "2026-11-03T12:00:00.000Z",
     "updateHour": 6,
     "updateMinute": 0,
@@ -38,40 +38,41 @@
     }
   },
   "sourceStatus": {
-    "checkedAt": "2026-12-31T18:47:39.900Z",
+    "checkedAt": "2027-01-01T18:52:27.172Z",
     "censusPopulation": {
       "ok": true,
       "status": 200,
-      "ms": 789,
+      "ms": 884,
       "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-POPCHG2020-2024.csv",
       "rows": 66,
       "states": 51,
       "source": "Census Bureau no-key CSV"
     },
     "civicApiDocs": {
-      "ok": true,
-      "status": 200,
-      "ms": 892,
-      "url": "https://www.civicapi.org/api-documentation"
+      "ok": false,
+      "status": 523,
+      "ms": 2144,
+      "url": "https://www.civicapi.org/api-documentation",
+      "error": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>"
     },
     "civicApiEndpoint": {
       "ok": false,
-      "status": 404,
-      "ms": 27,
+      "status": 522,
+      "ms": 19352,
       "url": "https://www.civicapi.org/api/v1/upcomingraces",
-      "error": "{\"message\":\"Route GET:/v1/upcomingraces not found\",\"error\":\"Not Found\",\"statusCode\":404}"
+      "error": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>"
     },
     "ddhqGenericBallot": {
       "ok": false,
       "status": 429,
-      "ms": 1021,
+      "ms": 1363,
       "url": "https://polls.decisiondeskhq.com/averages/generic-ballot/national/lv-rv-adults",
       "error": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" cont"
     },
     "electoralVoteSenatePolls": {
       "ok": true,
       "status": 200,
-      "ms": 963,
+      "ms": 1390,
       "url": "https://electoral-vote.com/evp2026/Senate/senate_polls.csv",
       "rows": 341,
       "currentCycleRows": 297
@@ -79,7 +80,7 @@
     "mitSenateReturns": {
       "ok": true,
       "status": 200,
-      "ms": 839,
+      "ms": 926,
       "url": "https://raw.githubusercontent.com/MEDSL/constituency-returns/master/1976-2018-senate.csv",
       "rows": 3421,
       "states": 50
@@ -87,7 +88,7 @@
     "openFecCandidateSummary": {
       "ok": true,
       "status": 200,
-      "ms": 2209,
+      "ms": 2229,
       "url": "https://www.fec.gov/files/bulk-downloads/2026/candidate_summary_2026.csv",
       "rows": 4546,
       "senateStates": 50,
@@ -96,7 +97,7 @@
     "pollfinityAverages": {
       "ok": true,
       "status": 200,
-      "ms": 205,
+      "ms": 180,
       "url": "https://pollfinity.com/averages.json",
       "genericBallotPolls": 0,
       "genericBallotMargin": 0,
@@ -106,13 +107,13 @@
     "raceToTheWhGenericBallot": {
       "ok": true,
       "status": 200,
-      "ms": 894,
+      "ms": 1045,
       "url": "https://www.racetothewh.com/polls/genericballot"
     },
     "raceToTheWhSenatePolls": {
       "ok": true,
       "status": 200,
-      "ms": 893,
+      "ms": 1051,
       "url": "https://www.racetothewh.com/senate/26polls",
       "hasStaticRows": false,
       "note": "Reachable, but no stable row-level poll data was present in the fetched HTML."
@@ -120,242 +121,242 @@
     "realClearPollingSenate": {
       "ok": false,
       "status": 403,
-      "ms": 201,
+      "ms": 223,
       "url": "https://www.realclearpolling.com/latest-polls/senate",
       "error": "<html lang=\"en\"><head><title>realclearpolling.com</title><style>#cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}}</style></head><body style=\"marg"
     },
     "twoSeventyToWinLatestPolls": {
       "ok": true,
       "status": 200,
-      "ms": 1547,
+      "ms": 1483,
       "url": "https://www.270towin.com/polls/latest-2026-senate-election-polls/"
     },
     "twoSeventyToWinPollingIndex": {
       "ok": true,
       "status": 200,
-      "ms": 1728,
+      "ms": 1859,
       "url": "https://www.270towin.com/content/2026-senate-polling"
     },
     "twoSeventyToWinPollsAK": {
       "ok": true,
       "status": 200,
-      "ms": 1224,
+      "ms": 1842,
       "url": "https://www.270towin.com/2026-senate-polls/alaska"
     },
     "twoSeventyToWinPollsAL": {
       "ok": true,
       "status": 200,
-      "ms": 1027,
+      "ms": 1246,
       "url": "https://www.270towin.com/2026-senate-polls/alabama"
     },
     "twoSeventyToWinPollsAR": {
       "ok": true,
       "status": 200,
-      "ms": 1213,
+      "ms": 1027,
       "url": "https://www.270towin.com/2026-senate-polls/arkansas"
     },
     "twoSeventyToWinPollsCO": {
       "ok": true,
       "status": 200,
-      "ms": 1064,
+      "ms": 1248,
       "url": "https://www.270towin.com/2026-senate-polls/colorado"
     },
     "twoSeventyToWinPollsDE": {
       "ok": false,
       "status": 404,
-      "ms": 466,
+      "ms": 548,
       "url": "https://www.270towin.com/2026-senate-polls/delaware",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinPollsFL": {
       "ok": true,
       "status": 200,
-      "ms": 1043,
+      "ms": 1347,
       "url": "https://www.270towin.com/2026-senate-polls/florida"
     },
     "twoSeventyToWinPollsGA": {
       "ok": true,
       "status": 200,
-      "ms": 1134,
+      "ms": 1411,
       "url": "https://www.270towin.com/2026-senate-polls/georgia"
     },
     "twoSeventyToWinPollsIA": {
       "ok": true,
       "status": 200,
-      "ms": 1902,
+      "ms": 1713,
       "url": "https://www.270towin.com/2026-senate-polls/iowa"
     },
     "twoSeventyToWinPollsID": {
       "ok": true,
       "status": 200,
-      "ms": 1565,
+      "ms": 1493,
       "url": "https://www.270towin.com/2026-senate-polls/idaho"
     },
     "twoSeventyToWinPollsIL": {
       "ok": true,
       "status": 200,
-      "ms": 1306,
+      "ms": 1448,
       "url": "https://www.270towin.com/2026-senate-polls/illinois"
     },
     "twoSeventyToWinPollsKS": {
       "ok": true,
       "status": 200,
-      "ms": 1497,
+      "ms": 2113,
       "url": "https://www.270towin.com/2026-senate-polls/kansas"
     },
     "twoSeventyToWinPollsKY": {
       "ok": true,
       "status": 200,
-      "ms": 1081,
+      "ms": 1963,
       "url": "https://www.270towin.com/2026-senate-polls/kentucky"
     },
     "twoSeventyToWinPollsLA": {
       "ok": true,
       "status": 200,
-      "ms": 1095,
+      "ms": 1336,
       "url": "https://www.270towin.com/2026-senate-polls/louisiana"
     },
     "twoSeventyToWinPollsMA": {
       "ok": true,
       "status": 200,
-      "ms": 1309,
+      "ms": 1493,
       "url": "https://www.270towin.com/2026-senate-polls/massachusetts"
     },
     "twoSeventyToWinPollsME": {
       "ok": true,
       "status": 200,
-      "ms": 1338,
+      "ms": 1719,
       "url": "https://www.270towin.com/2026-senate-polls/maine"
     },
     "twoSeventyToWinPollsMI": {
       "ok": true,
       "status": 200,
-      "ms": 1467,
+      "ms": 1511,
       "url": "https://www.270towin.com/2026-senate-polls/michigan"
     },
     "twoSeventyToWinPollsMN": {
       "ok": true,
       "status": 200,
-      "ms": 1637,
+      "ms": 1672,
       "url": "https://www.270towin.com/2026-senate-polls/minnesota"
     },
     "twoSeventyToWinPollsMS": {
       "ok": false,
       "status": 404,
-      "ms": 571,
+      "ms": 975,
       "url": "https://www.270towin.com/2026-senate-polls/mississippi",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinPollsMT": {
       "ok": true,
       "status": 200,
-      "ms": 1406,
+      "ms": 2017,
       "url": "https://www.270towin.com/2026-senate-polls/montana"
     },
     "twoSeventyToWinPollsNC": {
       "ok": true,
       "status": 200,
-      "ms": 1855,
+      "ms": 2069,
       "url": "https://www.270towin.com/2026-senate-polls/north-carolina"
     },
     "twoSeventyToWinPollsNE": {
       "ok": true,
       "status": 200,
-      "ms": 1564,
+      "ms": 1665,
       "url": "https://www.270towin.com/2026-senate-polls/nebraska"
     },
     "twoSeventyToWinPollsNH": {
       "ok": true,
       "status": 200,
-      "ms": 1671,
+      "ms": 1795,
       "url": "https://www.270towin.com/2026-senate-polls/new-hampshire"
     },
     "twoSeventyToWinPollsNJ": {
       "ok": false,
       "status": 404,
-      "ms": 1292,
+      "ms": 867,
       "url": "https://www.270towin.com/2026-senate-polls/new-jersey",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinPollsNM": {
       "ok": true,
       "status": 200,
-      "ms": 1964,
+      "ms": 1706,
       "url": "https://www.270towin.com/2026-senate-polls/new-mexico"
     },
     "twoSeventyToWinPollsOH": {
       "ok": true,
       "status": 200,
-      "ms": 1838,
+      "ms": 1983,
       "url": "https://www.270towin.com/2026-senate-polls/ohio"
     },
     "twoSeventyToWinPollsOK": {
       "ok": true,
       "status": 200,
-      "ms": 1397,
+      "ms": 1404,
       "url": "https://www.270towin.com/2026-senate-polls/oklahoma"
     },
     "twoSeventyToWinPollsOR": {
       "ok": false,
       "status": 404,
-      "ms": 1012,
+      "ms": 1590,
       "url": "https://www.270towin.com/2026-senate-polls/oregon",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinPollsRI": {
       "ok": true,
       "status": 200,
-      "ms": 2302,
+      "ms": 1689,
       "url": "https://www.270towin.com/2026-senate-polls/rhode-island"
     },
     "twoSeventyToWinPollsSC": {
       "ok": true,
       "status": 200,
-      "ms": 1842,
+      "ms": 1678,
       "url": "https://www.270towin.com/2026-senate-polls/south-carolina"
     },
     "twoSeventyToWinPollsSD": {
       "ok": true,
       "status": 200,
-      "ms": 1831,
+      "ms": 1681,
       "url": "https://www.270towin.com/2026-senate-polls/south-dakota"
     },
     "twoSeventyToWinPollsTN": {
       "ok": true,
       "status": 200,
-      "ms": 1932,
+      "ms": 1688,
       "url": "https://www.270towin.com/2026-senate-polls/tennessee"
     },
     "twoSeventyToWinPollsTX": {
       "ok": true,
       "status": 200,
-      "ms": 2154,
+      "ms": 2361,
       "url": "https://www.270towin.com/2026-senate-polls/texas"
     },
     "twoSeventyToWinPollsVA": {
       "ok": true,
       "status": 200,
-      "ms": 1738,
+      "ms": 1712,
       "url": "https://www.270towin.com/2026-senate-polls/virginia"
     },
     "twoSeventyToWinPollsWV": {
       "ok": false,
       "status": 404,
-      "ms": 1212,
+      "ms": 1672,
       "url": "https://www.270towin.com/2026-senate-polls/west-virginia",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinPollsWY": {
       "ok": false,
       "status": 404,
-      "ms": 1221,
+      "ms": 1495,
       "url": "https://www.270towin.com/2026-senate-polls/wyoming",
       "error": "{\"status\":\"not_available\"}"
     },
     "twoSeventyToWinRacePolls": {
       "ok": true,
       "status": 200,
-      "ms": 2320,
+      "ms": 2373,
       "url": "https://www.270towin.com/2026-senate-polls/{state}",
       "pages": 35,
       "okPages": 29,
@@ -365,14 +366,14 @@
     "usPollingDataGenericBallot": {
       "ok": true,
       "status": 200,
-      "ms": 549,
+      "ms": 441,
       "url": "https://uspollingdata.com/polls/generic-ballot/",
       "margin": null
     },
     "usPollingDataSenatePolling": {
       "ok": true,
       "status": 200,
-      "ms": 1237,
+      "ms": 1340,
       "url": "https://uspollingdata.com/polls/senate-polling/",
       "hasSenateTable": true,
       "note": "Reachable, but not blended because several listed races/candidates do not match this Senate cycle ledger."
@@ -380,7 +381,7 @@
     "votehubGenericBallot": {
       "ok": false,
       "status": 410,
-      "ms": 341,
+      "ms": 240,
       "url": "https://api.votehub.com/polls?poll_type=generic-ballot&subject=2026",
       "error": "{\"detail\": \"The polling API has been relocated to polling.votehub.com\"}"
     }
@@ -441,7 +442,7 @@
     "mitStates": 50,
     "censusStates": 51,
     "civicApi": {
-      "documentationReachable": true,
+      "documentationReachable": false,
       "endpointReachable": false,
       "note": "Docs are reachable, but tested no-key API endpoints currently return 404; using MIT/MEDSL historical results instead."
     },
@@ -932,8 +933,8 @@
   },
   "calibration": {
     "sample": 35,
-    "meanBrier": 0.13949142857142857,
-    "meanAbsoluteMarginError": 12.556857142857144,
+    "meanBrier": 0.1394885714285714,
+    "meanAbsoluteMarginError": 12.557142857142857,
     "note": "Current diagnostic only: compares the live model shape against each state's latest available MIT/MEDSL Senate result. The archived-input backtest is tracked separately below.",
     "buckets": [
       {
@@ -1455,7 +1456,7 @@
         "latestHistoricalYear": 2016,
         "predicted": 0.799,
         "actual": 0,
-        "brier": 0.6385,
+        "brier": 0.6384,
         "absoluteMarginError": 24.1,
         "tags": [
           "Likely D",
@@ -2623,6 +2624,11 @@
       "date": "2026-12-31",
       "dem": 0.4709,
       "rep": 0.5291
+    },
+    {
+      "date": "2027-01-01",
+      "dem": 0.472375,
+      "rep": 0.527625
     }
   ],
   "seatHistory": [
@@ -3765,6 +3771,11 @@
       "date": "2026-12-31",
       "dem": 50,
       "rep": 50
+    },
+    {
+      "date": "2027-01-01",
+      "dem": 50,
+      "rep": 50
     }
   ],
   "races": [
@@ -3877,7 +3888,7 @@
       },
       "margin": -18.026292223377077,
       "error": 7.8999999999999995,
-      "demProbability": 0.030119999999999997,
+      "demProbability": 0.033024,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -3982,13 +3993,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.96988,
+      "winnerProbability": 0.9669760000000001,
       "competitive": false,
       "displayName": "Alabama Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.012722755513526739,
-      "demTippingPower": 0.0019,
-      "repTippingPower": 0.131025,
+      "tippingPower": 0.013211948999368716,
+      "demTippingPower": 0.002,
+      "repTippingPower": 0.130025,
       "uncertaintyBadges": [
         "thin polling",
         "runoff pending",
@@ -3996,10 +4007,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.03732
-        },
         {
           "date": "2026-07-05",
           "dem": 0.036336
@@ -4715,13 +4722,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.030119999999999997
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.033024
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -0.9,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.3,
+        "sinceWeek": 0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -4760,7 +4771,7 @@
           47
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 49,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollstergraph.com/poll/exclusive-atlas-us-ak-20261101-senate\" target=\"_blank\">AtlasIntel</a>",
@@ -4773,7 +4784,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 48,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -4786,7 +4797,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": 45,
           "source": "270toWin",
           "pollster": "<a href=\"https://x.com/The_Real_ASR/status/2116291676176331181\" target=\"_blank\">Alaska Survey Research</a>",
@@ -4799,7 +4810,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 43,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.filesforprogress.org/datasets/2026/10/dfp_alaska_oct_2026.pdf\" target=\"_blank\">Data for Progress</a>",
@@ -4812,7 +4823,7 @@
           "weight": 1.06
         },
         {
-          "days": -81,
+          "days": -82,
           "margin": 46,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-u-s-senate-surveys-alaska-ranks-choice-peltola-50-sullivan-48-kansas-hamilton-48-marshall-47-michigan-el-sayed-48-rogers-46/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -4825,7 +4836,7 @@
           "weight": 1.06
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 42,
           "source": "270toWin",
           "pollster": "<a href=\"https://x.com/The_Real_ASR/status/2107851752464884167\" target=\"_blank\">Alaska Survey Research</a>",
@@ -4838,7 +4849,7 @@
           "weight": 0.72
         },
         {
-          "days": -96,
+          "days": -97,
           "margin": 43,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/AK-Midterms-Survey-Report-0925.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -4851,7 +4862,7 @@
           "weight": 0.72
         },
         {
-          "days": -100,
+          "days": -101,
           "margin": 44,
           "source": "270toWin",
           "pollster": "<a href=\"https://x.com/The_Real_ASR/status/2102418467635011721\" target=\"_blank\">Alaska Survey Research</a>",
@@ -4864,7 +4875,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 45,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/ak/\" target=\"_blank\">co/efficient</a>",
@@ -4877,7 +4888,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 42,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-alaska.doi.10.26419-2fres.01065.016.pdf\" target=\"_blank\">AARP</a>",
@@ -4890,7 +4901,7 @@
           "weight": 0.72
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-final-alaska-survey-race-tied-in-first-round-48-peltola-48-sullivan-tied-in-ranked-choice-round/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -4903,7 +4914,7 @@
           "weight": 1.06
         },
         {
-          "days": -89,
+          "days": -90,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-alaska-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -4916,7 +4927,7 @@
           "weight": 1.06
         },
         {
-          "days": -90,
+          "days": -91,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/quantus-insights-survey-sullivan-peltola-deadlocked-in-alaska\" target=\"_blank\">Quantus Insights</a>",
@@ -4929,7 +4940,7 @@
           "weight": 0.72
         },
         {
-          "days": -136,
+          "days": -137,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.filesforprogress.org/datasets/2026/8/dfp_alaska_aug_2026.pdf\" target=\"_blank\">Change Research</a>",
@@ -4942,7 +4953,7 @@
           "weight": 0.72
         },
         {
-          "days": -183,
+          "days": -184,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-alaska-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -4955,7 +4966,7 @@
           "weight": 0.72
         },
         {
-          "days": -352,
+          "days": -353,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://alaskasurveyresearch.com/wp-content/uploads/202526-Winter-Alaska-Survey-Report.pdf\" target=\"_blank\">Alaska Survey Research</a>",
@@ -4968,7 +4979,7 @@
           "weight": 0.72
         },
         {
-          "days": -436,
+          "days": -437,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/alaska-survey-1025.pdf\" target=\"_blank\">Alaska Survey Research</a>",
@@ -4981,7 +4992,7 @@
           "weight": 0.72
         },
         {
-          "days": -510,
+          "days": -511,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.filesforprogress.org/datasets/2025/7/dfp_alaska_summer_2025_peltola.pdf\" target=\"_blank\">Data for Progress</a>",
@@ -5128,13 +5139,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": -0.32965120469748665,
+      "margin": -0.3301633026905675,
       "error": 11.06,
-      "demProbability": 0.46927199999999997,
-      "pollMargin": -1.5656891100658543,
+      "demProbability": 0.46903199999999995,
+      "pollMargin": -1.568016828216223,
       "pollSignal": {
-        "margin": -1.5656891100658543,
-        "totalWeight": 6.556368866358614,
+        "margin": -1.568016828216223,
+        "totalWeight": 6.511390094689933,
         "pollCount": 22,
         "pollsters": 22,
         "blendWeight": 0.22
@@ -5247,13 +5258,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.5307280000000001,
+      "winnerProbability": 0.5309680000000001,
       "competitive": true,
       "displayName": "Alaska Senate",
       "summary": "Mary Peltola and Dan Sullivan start close to even; the current probability margin is R+0.3 pts.",
-      "tippingPower": 0.22677054510407224,
-      "demTippingPower": 0.0699,
-      "repTippingPower": 0.0721,
+      "tippingPower": 0.22512695254120252,
+      "demTippingPower": 0.06925,
+      "repTippingPower": 0.071725,
       "uncertaintyBadges": [
         "primary unresolved",
         "ranked-choice",
@@ -5261,10 +5272,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.49913850000000004
-        },
         {
           "date": "2026-07-05",
           "dem": 0.4975215
@@ -5980,13 +5987,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.46927199999999997
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.46903199999999995
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -3.9,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0,
+        "sinceWeek": -0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -6008,7 +6019,7 @@
       "independent": "none",
       "polls": [
         {
-          "days": -76,
+          "days": -77,
           "margin": -9,
           "source": "270toWin",
           "pollster": "<a href=\"https://talkbusiness.net/2026/10/poll-cotton-takes-lead-over-shoffner/\" target=\"_blank\">Hendrix College</a>",
@@ -6021,7 +6032,7 @@
           "weight": 0.72
         },
         {
-          "days": -133,
+          "days": -134,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://talkbusiness.net/2026/08/poll-tight-race-for-us-senate-between-cotton-shoffner/\" target=\"_blank\">Hendrix College</a>",
@@ -6034,7 +6045,7 @@
           "weight": 0.72
         },
         {
-          "days": -134,
+          "days": -135,
           "margin": -16,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/663253f0bc87b7070102f41f/t/6a84d7e7aba1c8502eae54d2/1787090919855/AR+Toplines.pdf\" target=\"_blank\">J.L. Partners</a>",
@@ -6172,16 +6183,16 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": -20.538974453896195,
+      "margin": -20.537944595861198,
       "error": 5.2,
-      "demProbability": 0.004536,
-      "pollMargin": -6.873721866863846,
+      "demProbability": 0.0037439999999999995,
+      "pollMargin": -6.8737218668638445,
       "pollSignal": {
-        "margin": -6.873721866863846,
-        "totalWeight": 0.7644461078636497,
+        "margin": -6.8737218668638445,
+        "totalWeight": 0.7585812362450363,
         "pollCount": 3,
         "pollsters": 3,
-        "blendWeight": 0.14155265695517938
+        "blendWeight": 0.14140283156873726
       },
       "inputQuality": {
         "score": 94,
@@ -6278,22 +6289,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.995464,
+      "winnerProbability": 0.996256,
       "competitive": false,
       "displayName": "Arkansas Senate",
       "summary": "Tom Cotton is the Republican incumbent; the current forecast gives Republicans a 100% chance.",
-      "tippingPower": 0.004992596013901449,
-      "demTippingPower": 0.00005,
-      "repTippingPower": 0.132625,
+      "tippingPower": 0.00450515387740425,
+      "demTippingPower": 0.000075,
+      "repTippingPower": 0.13165,
       "uncertaintyBadges": [
         "stable inputs"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.0066
-        },
         {
           "date": "2026-07-05",
           "dem": 0.006383999999999999
@@ -7009,13 +7016,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.004536
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.0037439999999999995
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -0.1,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -7117,7 +7128,7 @@
       },
       "margin": 16.249043035722952,
       "error": 6.9,
-      "demProbability": 0.9661637999999999,
+      "demProbability": 0.96519075,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -7211,13 +7222,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.9661637999999999,
+      "winnerProbability": 0.96519075,
       "competitive": false,
       "displayName": "Colorado Senate",
       "summary": "John Hickenlooper is the Democratic incumbent; the current forecast gives Democrats a 97% chance.",
-      "tippingPower": 0.02085748826573273,
-      "demTippingPower": 0.12665,
-      "repTippingPower": 0.001525,
+      "tippingPower": 0.02125596571685324,
+      "demTippingPower": 0.12715,
+      "repTippingPower": 0.0017,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -7225,10 +7236,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9719023
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9732495999999999
@@ -7944,13 +7951,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.9661637999999999
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.96519075
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -0.6,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": -0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -8052,7 +8063,7 @@
       },
       "margin": 19.132707662793436,
       "error": 6.9,
-      "demProbability": 0.98255595,
+      "demProbability": 0.98375355,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -8141,13 +8152,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.98255595,
+      "winnerProbability": 0.98375355,
       "competitive": false,
       "displayName": "Delaware Senate",
       "summary": "Chris Coons is the Democratic incumbent; the current forecast gives Democrats a 98% chance.",
-      "tippingPower": 0.015052399097057146,
-      "demTippingPower": 0.127125,
-      "repTippingPower": 0.000625,
+      "tippingPower": 0.01460078405507407,
+      "demTippingPower": 0.127775,
+      "repTippingPower": 0.00055,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -8155,10 +8166,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9839282
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9842774999999999
@@ -8874,13 +8881,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.98255595
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.98375355
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -0.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -8902,7 +8913,7 @@
       "independent": "none",
       "polls": [
         {
-          "days": -59,
+          "days": -60,
           "margin": -7,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/02/midterms-2026-two/\" target=\"_blank\">ResearchCo</a>",
@@ -8915,7 +8926,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": -9,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.targoz.com/market-matters-blog/2026/11/2/republicans-lead-all-five-florida-statewide-races\" target=\"_blank\">Targoz Market Research</a>",
@@ -8928,7 +8939,7 @@
           "weight": 1.06
         },
         {
-          "days": -61,
+          "days": -62,
           "margin": -4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.stetson.edu/artsci/cpor/media/cpor-release-lateoct2026.pdf\" target=\"_blank\">Stetson University</a>",
@@ -8941,7 +8952,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-florida-survey-donalds-49-jolly-45-moody-49-nixon-43/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -8954,7 +8965,7 @@
           "weight": 1.06
         },
         {
-          "days": -64,
+          "days": -65,
           "margin": -4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.stpetepolls.org/files/StPetePolls_2026_State_Gov_October27_P4GSI29L.pdf\" target=\"_blank\">St. Pete Polls</a>",
@@ -8967,7 +8978,7 @@
           "weight": 1.06
         },
         {
-          "days": -64,
+          "days": -65,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-fl-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -8980,7 +8991,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/fl-u-s-senate/2026-10-27/\" target=\"_blank\">ActiVote</a>",
@@ -8993,7 +9004,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": -8,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/10/NetChoice-October-2026-Antitrust-Tech-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -9006,7 +9017,7 @@
           "weight": 1.06
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": -4,
           "source": "270toWin",
           "pollster": "<a href=\"https://floridapolitics.com/archives/825948-unf-poll-governors-race-too-close-to-call-in-final-days/\" target=\"_blank\">Univ. of North Florida</a>",
@@ -9019,7 +9030,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": -8,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/fl/\" target=\"_blank\">co/efficient</a>",
@@ -9032,7 +9043,7 @@
           "weight": 0.72
         },
         {
-          "days": -75,
+          "days": -76,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/fl-u-s-senate/\" target=\"_blank\">ActiVote</a>",
@@ -9045,7 +9056,7 @@
           "weight": 0.72
         },
         {
-          "days": -78,
+          "days": -79,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.mdwcomm.com/media/florida-statewide-poll-october-2026.html\" target=\"_blank\">MDW Communications</a>",
@@ -9058,7 +9069,7 @@
           "weight": 0.72
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": -11,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.stetson.edu/artsci/cpor/media/cpor-october-2026-pr.docx\" target=\"_blank\">Stetson University</a>",
@@ -9071,7 +9082,7 @@
           "weight": 0.72
         },
         {
-          "days": -83,
+          "days": -84,
           "margin": -10,
           "source": "270toWin",
           "pollster": "<a href=\"https://jamesmadison.org/new-jmi-poll-republicans-hold-double-digit-leads-in-key-statewide-races-florida-voters-focused-on-affordability/\" target=\"_blank\">James Madison Institute</a>",
@@ -9084,7 +9095,7 @@
           "weight": 0.72
         },
         {
-          "days": -84,
+          "days": -85,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.stpetepolls.org/files/StPetePolls_2026_State_Gov_October7_K7ZU3GA.pdf\" target=\"_blank\">St. Pete Polls</a>",
@@ -9097,7 +9108,7 @@
           "weight": 0.72
         },
         {
-          "days": -85,
+          "days": -86,
           "margin": -10,
           "source": "270toWin",
           "pollster": "<a href=\"https://floridapolitics.com/archives/823612-mason-dixon-poll-byron-donalds-leads-david-jolly-48-41-with-1-in-4-independents-still-undecided/\" target=\"_blank\">Mason-Dixon</a>",
@@ -9110,7 +9121,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": -5,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_fl_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -9123,7 +9134,7 @@
           "weight": 0.72
         },
         {
-          "days": -94,
+          "days": -95,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement\" target=\"_blank\">Change Research</a>",
@@ -9136,7 +9147,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": -11,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.stetson.edu/artsci/cpor/media/cpor-sep-2026-report-2.pdf\" target=\"_blank\">Stetson University</a>",
@@ -9149,7 +9160,7 @@
           "weight": 0.72
         },
         {
-          "days": -100,
+          "days": -101,
           "margin": -7,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-florida-u-s-senate-survey-moody-leads-nixon-by-7/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -9162,7 +9173,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"http://stpetepolls.org/files/StPetePolls_2026_State_Gov_September17_G7V29XU6.pdf\" target=\"_blank\">St. Pete Polls</a>",
@@ -9175,7 +9186,7 @@
           "weight": 0.72
         },
         {
-          "days": -111,
+          "days": -112,
           "margin": -7,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/16sHzNc56BcgsU-2TFKUziet9gzS3PYnE/view\" target=\"_blank\">Quantus Insights</a>",
@@ -9188,7 +9199,7 @@
           "weight": 0.72
         },
         {
-          "days": -164,
+          "days": -165,
           "margin": -8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.news4jax.com/news/politics/2026/07/20/florida-voters-split-on-phasing-out-property-taxes-until-budget-effects-are-explained-unf-poll-finds/\" target=\"_blank\">Univ. of North Florida</a>",
@@ -9201,7 +9212,7 @@
           "weight": 0.72
         },
         {
-          "days": -249,
+          "days": -250,
           "margin": -13,
           "source": "270toWin",
           "pollster": "<a href=\"https://www2.stetson.edu/today/2026/04/stetson-poll-republicans-lead-in-florida-2026-races-but-many-voters-still-undecided/\" target=\"_blank\">Stetson University</a>",
@@ -9214,7 +9225,7 @@
           "weight": 0.72
         },
         {
-          "days": -273,
+          "days": -274,
           "margin": -11,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/florida-2026-poll-donalds-leads-gop-primary-for-governor-republicans-outpace-democrats-in-florida-elections/\" target=\"_blank\">Emerson College</a>",
@@ -9227,7 +9238,7 @@
           "weight": 0.72
         },
         {
-          "days": -302,
+          "days": -303,
           "margin": -8,
           "source": "270toWin",
           "pollster": "<a href=\"file:///C:/Users/allan/AppData/Local/Microsoft/Olk/Attachments/ooa-9a4f921b-98ac-421c-abed-fbabfa537d3c/c7c69487bf1faee6e29cbc1fcc34b0d8f4c084d2d6607f5da711ed86d1e62b08/PORL+2026+Spring+Statewide+LV+-+EMBARGO+3.4.26.pdf\" target=\"_blank\">Univ. of North Florida</a>",
@@ -9376,11 +9387,11 @@
       },
       "margin": -15.412004275726973,
       "error": 6.18,
-      "demProbability": 0.02988,
-      "pollMargin": -6.297762488211528,
+      "demProbability": 0.030383999999999998,
+      "pollMargin": -6.297762488211526,
       "pollSignal": {
-        "margin": -6.297762488211528,
-        "totalWeight": 9.072240090574388,
+        "margin": -6.297762488211526,
+        "totalWeight": 9.002637377084024,
         "pollCount": 26,
         "pollsters": 26,
         "blendWeight": 0.22
@@ -9482,22 +9493,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.97012,
+      "winnerProbability": 0.969616,
       "competitive": false,
       "displayName": "Florida Senate",
       "summary": "Special election with Republicans at 97% in the current forecast.",
-      "tippingPower": 0.011343321665410666,
-      "demTippingPower": 0.001575,
-      "repTippingPower": 0.131675,
+      "tippingPower": 0.01136910540407098,
+      "demTippingPower": 0.001525,
+      "repTippingPower": 0.13095,
       "uncertaintyBadges": [
         "primary unresolved"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.028272
-        },
         {
           "date": "2026-07-05",
           "dem": 0.030216000000000003
@@ -10213,13 +10220,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.02988
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.030383999999999998
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -0.8,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": 0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -10257,7 +10268,7 @@
           57
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 10,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/02/midterms-2026-two/\" target=\"_blank\">ResearchCo</a>",
@@ -10270,7 +10281,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/it-figures-in-matt-towery-and-insideradvantages-final-public-poll-at-the-end-of-a-26-year-career-georgias-governors-race-has-a-3-separation-insideradvantages-final-georgia-governors-su/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -10283,7 +10294,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": 15,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/10/NetChoice-October-2026-Antitrust-Tech-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -10296,7 +10307,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/ga-u-s-senate/\" target=\"_blank\">ActiVote</a>",
@@ -10309,7 +10320,7 @@
           "weight": 1.06
         },
         {
-          "days": -73,
+          "days": -74,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/georgia-two-weeks-out-ossoff-ahead-down-ballot-near-even\" target=\"_blank\">Quantus Insights</a>",
@@ -10322,7 +10333,7 @@
           "weight": 1.06
         },
         {
-          "days": -82,
+          "days": -83,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/news/ga-senate-gen-1010/\" target=\"_blank\">Trafalgar Group</a>",
@@ -10335,7 +10346,7 @@
           "weight": 0.72
         },
         {
-          "days": -97,
+          "days": -98,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-georgia-survey-jackson-leads-by-two-in-race-for-governor-ossoff-leads-by-eight-in-senate-contest/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -10348,7 +10359,7 @@
           "weight": 0.72
         },
         {
-          "days": -99,
+          "days": -100,
           "margin": 10,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ga_20260915.pdf\" target=\"_blank\">YouGov</a>",
@@ -10361,7 +10372,7 @@
           "weight": 0.72
         },
         {
-          "days": -104,
+          "days": -105,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/ossoff-leads-collins-by-four-points-in-georgia-senate-race\" target=\"_blank\">Quantus Insights</a>",
@@ -10374,7 +10385,7 @@
           "weight": 0.72
         },
         {
-          "days": -108,
+          "days": -109,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/GA-General-Full-Report-0912.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -10387,7 +10398,7 @@
           "weight": 0.72
         },
         {
-          "days": -135,
+          "days": -136,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://jamesmagazinega.com/wp-content/uploads/2026/08/InsiderAdvantage-Poll-8.18.26-Crosstabs.jpg\" target=\"_blank\">InsiderAdvantage</a>",
@@ -10400,7 +10411,7 @@
           "weight": 0.72
         },
         {
-          "days": -161,
+          "days": -162,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-georgia.doi.10.26419-2fres.01065.004.pdf\" target=\"_blank\">AARP</a>",
@@ -10413,7 +10424,7 @@
           "weight": 0.72
         },
         {
-          "days": -176,
+          "days": -177,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://wick.io/research-georgia-election-survey-june-2026\" target=\"_blank\">Wick</a>",
@@ -10426,7 +10437,7 @@
           "weight": 0.72
         },
         {
-          "days": -183,
+          "days": -184,
           "margin": 13,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/fox_june-23-27-2026_complete_georgia_topline_july-1-release.pdf?_gl=1*1pcwk8e*_ga*YW1wLWpFd2V3RkhVMEdMV3kySEFRQ2hWb3c.*_ga_RH94J2NTVM*MTc4Mjk1NjA4Ny4xLjEuMTc4Mjk1NjA4Ny4wLjAuMA..\" target=\"_blank\">Fox News</a>",
@@ -10439,7 +10450,7 @@
           "weight": 0.72
         },
         {
-          "days": -254,
+          "days": -255,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/04/NetChoice-Apr-2026-National-Antitrust-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -10452,7 +10463,7 @@
           "weight": 0.72
         },
         {
-          "days": -301,
+          "days": -302,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/georgia-2026-poll-senator-ossoff-starts-re-election-near-50-and-outpaces-gop-field/\" target=\"_blank\">Emerson College</a>",
@@ -10465,7 +10476,7 @@
           "weight": 0.72
         },
         {
-          "days": -472,
+          "days": -473,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1s_XyIo0Rre1TGtVisHKu9hW3S4yEvxRl/view\" target=\"_blank\">Quantus Insights</a>",
@@ -10478,7 +10489,7 @@
           "weight": 0.72
         },
         {
-          "days": -588,
+          "days": -589,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://acrobat.adobe.com/id/urn:aaid:sc:US:90ddd7f9-bdbc-46ef-aeb2-c5a88db84a3d?viewer%21megaVerb=group-discover\" target=\"_blank\">Cygnal</a>",
@@ -10636,13 +10647,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 10.352177770212391,
+      "margin": 10.350955980067079,
       "error": 7.499999999999999,
-      "demProbability": 0.862490875,
-      "pollMargin": 7.514800168161577,
+      "demProbability": 0.862739625,
+      "pollMargin": 7.509246576591973,
       "pollSignal": {
-        "margin": 7.514800168161577,
-        "totalWeight": 5.878045747539494,
+        "margin": 7.509246576591973,
+        "totalWeight": 5.839229071104059,
         "pollCount": 22,
         "pollsters": 22,
         "blendWeight": 0.22
@@ -10755,22 +10766,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.862490875,
+      "winnerProbability": 0.862739625,
       "competitive": false,
       "displayName": "Georgia Senate",
       "summary": "Jon Ossoff is the Democratic incumbent; the current forecast gives Democrats a 86% chance.",
-      "tippingPower": 0.11517493666616235,
-      "demTippingPower": 0.121025,
-      "repTippingPower": 0.01275,
+      "tippingPower": 0.11325915973971726,
+      "demTippingPower": 0.1207,
+      "repTippingPower": 0.01095,
       "uncertaintyBadges": [
         "runoff pending"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.8667693750000001
-        },
         {
           "date": "2026-07-05",
           "dem": 0.868709625
@@ -11486,13 +11493,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.862490875
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.862739625
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -1.7,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0,
+        "sinceWeek": 0.4,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -11605,7 +11616,7 @@
       },
       "margin": -20.966631526578183,
       "error": 6.6,
-      "demProbability": 0.008256,
+      "demProbability": 0.008544,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -11699,23 +11710,19 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.991744,
+      "winnerProbability": 0.991456,
       "competitive": false,
       "displayName": "Idaho Senate",
       "summary": "Jim Risch is the Republican incumbent; the current forecast gives Republicans a 99% chance.",
-      "tippingPower": 0.006728046278737599,
-      "demTippingPower": 0.0003,
-      "repTippingPower": 0.132475,
+      "tippingPower": 0.00679958602090402,
+      "demTippingPower": 0.00035,
+      "repTippingPower": 0.131575,
       "uncertaintyBadges": [
         "thin polling",
         "independent factor"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.003096
-        },
         {
           "date": "2026-07-05",
           "dem": 0.0035039999999999997
@@ -12431,13 +12438,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.008256
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.008544
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -0.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -12459,7 +12470,7 @@
       "independent": "none",
       "polls": [
         {
-          "days": -59,
+          "days": -60,
           "margin": 13,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/02/midterms-2026-two/\" target=\"_blank\">ResearchCo</a>",
@@ -12472,7 +12483,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": 12,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/il-u-s-senate/2026-10-30/\" target=\"_blank\">ActiVote</a>",
@@ -12485,7 +12496,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 17,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/nc-u-s-senate/\" target=\"_blank\">ActiVote</a>",
@@ -12498,7 +12509,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 13,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.cnwmedia.com/article/cnw-poll-pritzker-leads-bailey-by-20-points-democrats-ahead-in-four-other-statewide-races\" target=\"_blank\">Public Policy Polling</a>",
@@ -12646,16 +12657,16 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 17.943311969344187,
+      "margin": 17.940619468818113,
       "error": 5.2,
-      "demProbability": 0.9889681,
+      "demProbability": 0.9883693,
       "pollMargin": 13.42629326655833,
       "pollSignal": {
         "margin": 13.42629326655833,
-        "totalWeight": 1.3785344338679606,
+        "totalWeight": 1.3679582436129427,
         "pollCount": 4,
         "pollsters": 4,
-        "blendWeight": 0.166991803126463
+        "blendWeight": 0.1667912637465599
       },
       "inputQuality": {
         "score": 94,
@@ -12752,22 +12763,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.9889681,
+      "winnerProbability": 0.9883693,
       "competitive": false,
       "displayName": "Illinois Senate",
       "summary": "Open-seat race with a Democratic edge in the current forecast.",
-      "tippingPower": 0.011990554634419311,
-      "demTippingPower": 0.127425,
-      "repTippingPower": 0.000125,
+      "tippingPower": 0.012356191847641857,
+      "demTippingPower": 0.12795,
+      "repTippingPower": 0.0001,
       "uncertaintyBadges": [
         "stable inputs"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9811837
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9799611500000001
@@ -13483,13 +13490,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.9889681
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.9883693
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -0.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -13608,7 +13619,7 @@
       },
       "margin": -6.385608753018541,
       "error": 7.705,
-      "demProbability": 0.24146399999999998,
+      "demProbability": 0.23887199999999997,
       "pollMargin": -3.896330761543991,
       "pollSignal": {
         "margin": -3.896330761543991,
@@ -13707,22 +13718,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.758536,
+      "winnerProbability": 0.761128,
       "competitive": false,
       "displayName": "Iowa Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.09136644885160178,
-      "demTippingPower": 0.031525,
-      "repTippingPower": 0.1108,
+      "tippingPower": 0.09077403365223755,
+      "demTippingPower": 0.03175,
+      "repTippingPower": 0.110175,
       "uncertaintyBadges": [
         "primary unresolved"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.239304
-        },
         {
           "date": "2026-07-05",
           "dem": 0.24254399999999998
@@ -14438,13 +14445,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.24146399999999998
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.23887199999999997
         }
       ],
       "movement": {
-        "sinceLastRun": 0.2,
-        "sinceWeek": -2.7,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.3,
+        "sinceWeek": -0.5,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -14546,7 +14557,7 @@
       },
       "margin": -11.724929527354176,
       "error": 8.225,
-      "demProbability": 0.113184,
+      "demProbability": 0.114312,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -14648,13 +14659,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.886816,
+      "winnerProbability": 0.885688,
       "competitive": false,
       "displayName": "Kansas Senate",
       "summary": "Roger Marshall is the Republican incumbent; the current forecast gives Republicans a 89% chance.",
-      "tippingPower": 0.0391420205786476,
-      "demTippingPower": 0.0123,
-      "repTippingPower": 0.124975,
+      "tippingPower": 0.038652904833414624,
+      "demTippingPower": 0.011825,
+      "repTippingPower": 0.12315,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -14662,10 +14673,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.110184
-        },
         {
           "date": "2026-07-05",
           "dem": 0.111912
@@ -15381,13 +15388,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.113184
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.114312
         }
       ],
       "movement": {
-        "sinceLastRun": 0.2,
-        "sinceWeek": -1.8,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": 0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -15500,7 +15511,7 @@
       },
       "margin": -17.9756699873336,
       "error": 5.75,
-      "demProbability": 0.012744,
+      "demProbability": 0.012696,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -15599,22 +15610,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.987256,
+      "winnerProbability": 0.987304,
       "competitive": false,
       "displayName": "Kentucky Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.00834482739362944,
-      "demTippingPower": 0.000375,
-      "repTippingPower": 0.132475,
+      "tippingPower": 0.008252495882970978,
+      "demTippingPower": 0.00025,
+      "repTippingPower": 0.131375,
       "uncertaintyBadges": [
         "thin polling"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.0162
-        },
         {
           "date": "2026-07-05",
           "dem": 0.014856
@@ -16330,13 +16337,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.012744
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.012696
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -16444,7 +16455,7 @@
       },
       "margin": -17.56210004597447,
       "error": 7.8999999999999995,
-      "demProbability": 0.032472,
+      "demProbability": 0.034008,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -16549,13 +16560,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.9675279999999999,
+      "winnerProbability": 0.965992,
       "competitive": false,
       "displayName": "Louisiana Senate",
       "summary": "Both parties have runoffs; the Republican incumbent was eliminated before the second round.",
-      "tippingPower": 0.013241285415266677,
-      "demTippingPower": 0.0023,
-      "repTippingPower": 0.1311,
+      "tippingPower": 0.013425890724474105,
+      "demTippingPower": 0.00215,
+      "repTippingPower": 0.130125,
       "uncertaintyBadges": [
         "thin polling",
         "runoff pending",
@@ -16563,10 +16574,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.036936000000000004
-        },
         {
           "date": "2026-07-05",
           "dem": 0.035304
@@ -17282,13 +17289,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.032472
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.034008
         }
       ],
       "movement": {
-        "sinceLastRun": -0.2,
-        "sinceWeek": -0.9,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.2,
+        "sinceWeek": -0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -17408,7 +17419,7 @@
       },
       "margin": 5.165181999525366,
       "error": 9.94,
-      "demProbability": 0.669824625,
+      "demProbability": 0.6692336249999999,
       "pollMargin": 0.5069498969829477,
       "pollSignal": {
         "margin": 0.5069498969829477,
@@ -17521,13 +17532,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.669824625,
+      "winnerProbability": 0.6692336249999999,
       "competitive": true,
       "displayName": "Maine Senate",
       "summary": "Susan Collins is the Republican incumbent; the current forecast gives Democrats a 67% chance.",
-      "tippingPower": 0.1425688981286591,
-      "demTippingPower": 0.0963,
-      "repTippingPower": 0.0415,
+      "tippingPower": 0.13950236648357967,
+      "demTippingPower": 0.09435,
+      "repTippingPower": 0.040425,
       "uncertaintyBadges": [
         "primary unresolved",
         "independent factor",
@@ -17535,10 +17546,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.68797325
-        },
         {
           "date": "2026-07-05",
           "dem": 0.689179875
@@ -18254,13 +18261,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.669824625
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.6692336249999999
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -2.7,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": 0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -18362,7 +18373,7 @@
       },
       "margin": 20.25848981186534,
       "error": 6.9,
-      "demProbability": 0.9870719,
+      "demProbability": 0.9870469500000001,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -18471,13 +18482,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.9870719,
+      "winnerProbability": 0.9870469500000001,
       "competitive": false,
       "displayName": "Massachusetts Senate",
       "summary": "Ed Markey is the Democratic incumbent; the current forecast gives Democrats a 99% chance.",
-      "tippingPower": 0.013003336446835628,
-      "demTippingPower": 0.127375,
-      "repTippingPower": 0.000525,
+      "tippingPower": 0.01304369880804056,
+      "demTippingPower": 0.1279,
+      "repTippingPower": 0.000275,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -18485,10 +18496,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.98929245
-        },
         {
           "date": "2026-07-05",
           "dem": 0.98944215
@@ -19204,13 +19211,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.9870719
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.9870469500000001
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -19248,7 +19259,7 @@
           54
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and\" target=\"_blank\">Emerson College</a>",
@@ -19261,7 +19272,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollstergraph.com/poll/exclusive-atlas-us-mi-20261101-senate\" target=\"_blank\">AtlasIntel</a>",
@@ -19274,7 +19285,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/11/MI-Gen-Sen-Poll-Report-1101.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -19287,7 +19298,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/01/midterms-2026-one/\" target=\"_blank\">ResearchCo</a>",
@@ -19300,7 +19311,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -19313,7 +19324,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -19326,7 +19337,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.dataforprogress.org/blog/2026/10/30/democratic-senate-candidates-lead-in-maine-michigan-and-texas\" target=\"_blank\">Data for Progress</a>",
@@ -19339,7 +19350,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://polisci.msu.edu/_assets/MI_2026_pre_election_report.pdf\" target=\"_blank\">Michigan State Univ.</a>",
@@ -19352,7 +19363,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://s3.documentcloud.org/documents/28856720/cnn-poll-conducted-by-ssrs-michigan-october.pdf\" target=\"_blank\">CNN / SSRS</a>",
@@ -19365,7 +19376,7 @@
           "weight": 1.06
         },
         {
-          "days": -64,
+          "days": -65,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/\" target=\"_blank\">Mitchell Research</a>",
@@ -19378,7 +19389,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.detroitnews.com/story/news/politics/2026/10/27/jocelyn-bensons-lead-over-john-james-grows-in-michigan-governor-race/92441176007/\" target=\"_blank\">Glengariff Group</a>",
@@ -19391,7 +19402,7 @@
           "weight": 1.06
         },
         {
-          "days": -66,
+          "days": -67,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf\" target=\"_blank\">Michigan State Univ.</a>",
@@ -19404,7 +19415,7 @@
           "weight": 0.72
         },
         {
-          "days": -69,
+          "days": -70,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -19417,7 +19428,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -19430,7 +19441,7 @@
           "weight": 0.72
         },
         {
-          "days": -81,
+          "days": -82,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-u-s-senate-surveys-alaska-ranks-choice-peltola-50-sullivan-48-kansas-hamilton-48-marshall-47-michigan-el-sayed-48-rogers-46/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -19443,7 +19454,7 @@
           "weight": 0.72
         },
         {
-          "days": -83,
+          "days": -84,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://x.com/rbrtraining/status/2108302504446337272\" target=\"_blank\">Z to A Research</a>",
@@ -19456,7 +19467,7 @@
           "weight": 0.72
         },
         {
-          "days": -85,
+          "days": -86,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/michigan-senate-el-sayed-48-rogers-47-at-four-weeks-out\" target=\"_blank\">Quantus Insights</a>",
@@ -19469,7 +19480,7 @@
           "weight": 0.72
         },
         {
-          "days": -85,
+          "days": -86,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://static01.nyt.com/newsgraphics/documenttools/517739e11050c66b/43ffa3c2-full.pdf\" target=\"_blank\">Guidant Polling</a>",
@@ -19482,7 +19493,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -19495,7 +19506,7 @@
           "weight": 0.72
         },
         {
-          "days": -87,
+          "days": -88,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/5f14ae6fb2a20e01e9c6d608/t/6ac40987eb519d3ce159c107/1791232391610/Mitchell%2BMI%2BPoll%2BUS%2BSENATE%2BPress%2BRelease%2B1043PM%2B10-4-26_A.pdf\" target=\"_blank\">Mitchell Research</a>",
@@ -19508,7 +19519,7 @@
           "weight": 0.72
         },
         {
-          "days": -91,
+          "days": -92,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/MI-Gen-Sen-Poll-Report-1001.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -19521,7 +19532,7 @@
           "weight": 0.72
         },
         {
-          "days": -92,
+          "days": -93,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/09/fox_september-24-28-2026_michigan_topline_september-30-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -19534,7 +19545,7 @@
           "weight": 0.72
         },
         {
-          "days": -92,
+          "days": -93,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-september-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -19547,7 +19558,7 @@
           "weight": 0.72
         },
         {
-          "days": -93,
+          "days": -94,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://enjoyer.com/michigan-poll-fall-2026/\" target=\"_blank\">Cygnal</a>",
@@ -19560,7 +19571,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/09/24/polls/times-siena-poll-mi-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -19573,7 +19584,7 @@
           "weight": 0.72
         },
         {
-          "days": -99,
+          "days": -100,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/mi/\" target=\"_blank\">co/efficient</a>",
@@ -19586,7 +19597,7 @@
           "weight": 0.72
         },
         {
-          "days": -100,
+          "days": -101,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/9_22_2026_michigan_statewide_marginals.pdf\" target=\"_blank\">Suffolk University</a>",
@@ -19599,7 +19610,7 @@
           "weight": 0.72
         },
         {
-          "days": -104,
+          "days": -105,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/mi-top-line-tabs/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -19612,7 +19623,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.washingtonpost.com/documents/08fa9b5e-43ac-456c-a706-4c33ec6506dc.pdf\" target=\"_blank\">Wash. Post-Schar School</a>",
@@ -19625,7 +19636,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/michigan-2026-poll-el-sayed-and-rogers-locked-in-close-election/\" target=\"_blank\">Emerson College</a>",
@@ -19638,7 +19649,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/MI-Gen-Sen-Full-Report-0910.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -19651,7 +19662,7 @@
           "weight": 0.72
         },
         {
-          "days": -113,
+          "days": -114,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.documentcloud.org/documents/28608784-cnn-poll-conducted-by-ssrs-michigan/\" target=\"_blank\">CNN / SSRS</a>",
@@ -19664,7 +19675,7 @@
           "weight": 0.72
         },
         {
-          "days": -114,
+          "days": -115,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.clickondetroit.com/news/local/2026/09/08/poll-which-us-senate-candidates-are-most-favorable-to-michigan-voters/\" target=\"_blank\">Glengariff Group</a>",
@@ -19677,7 +19688,7 @@
           "weight": 0.72
         },
         {
-          "days": -121,
+          "days": -122,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://ippsr.msu.edu/news/msu-poll-shows-democrats-lead-republicans-coalesce-behind-rogers\" target=\"_blank\">Michigan State Univ.</a>",
@@ -19690,7 +19701,7 @@
           "weight": 0.72
         },
         {
-          "days": -124,
+          "days": -125,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://data.ddhq.io/polls/2026/08/29/EPIC-MRA-Michigan\" target=\"_blank\">EPIC-MRA</a>",
@@ -19703,7 +19714,7 @@
           "weight": 0.72
         },
         {
-          "days": -133,
+          "days": -134,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-michigan.doi.10.26419-2fres.01065.010.pdf\" target=\"_blank\">AARP</a>",
@@ -19716,7 +19727,7 @@
           "weight": 0.72
         },
         {
-          "days": -134,
+          "days": -135,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.realclearpolitics.com/docs/2026/Toplines-Michigan-Statewide-August2026.pdf\" target=\"_blank\">Susquehanna Polling</a>",
@@ -19729,7 +19740,7 @@
           "weight": 0.72
         },
         {
-          "days": -135,
+          "days": -136,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://tippinsights.com/league-of-american-workers-survey-michigan-2/\" target=\"_blank\">TIPP</a>",
@@ -19742,7 +19753,7 @@
           "weight": 0.72
         },
         {
-          "days": -140,
+          "days": -141,
           "margin": -4,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/08/fox_august-6-10-2026_michigan_topline_august-13-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -19755,7 +19766,7 @@
           "weight": 0.72
         },
         {
-          "days": -151,
+          "days": -152,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/epic-mra-michigan-general-july-2026.pdf\" target=\"_blank\">EPIC-MRA</a>",
@@ -19768,7 +19779,7 @@
           "weight": 0.72
         },
         {
-          "days": -153,
+          "days": -154,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/5f14ae6fb2a20e01e9c6d608/t/6a6d26262f442f133d15fa49/1785538087149/MITCHELL+MI+Poll+Nov+Electio+Press+Release+7-31-2026+305PM_A.pdf\" target=\"_blank\">Mitchell Research</a>",
@@ -19781,7 +19792,7 @@
           "weight": 0.72
         },
         {
-          "days": -156,
+          "days": -157,
           "margin": -10,
           "source": "270toWin",
           "pollster": "<a href=\"https://mea.org/wp-content/uploads/2026/07/MICHIGAN-EDUCATION-SURVEY-REPORT-FINAL54.pdf\" target=\"_blank\">Glengariff Group</a>",
@@ -19794,7 +19805,7 @@
           "weight": 0.72
         },
         {
-          "days": -183,
+          "days": -184,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/michigan-senate-el-sayed-leads-primary-fall-race-remains-tight\" target=\"_blank\">Quantus Insights</a>",
@@ -19807,7 +19818,7 @@
           "weight": 0.72
         },
         {
-          "days": -197,
+          "days": -198,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.realclearpolitics.com/docs/2026/MITCHELL_MI_Poll_Press_Release_6-17-2026_7PM.pdf\" target=\"_blank\">Mitchell Research</a>",
@@ -19820,7 +19831,7 @@
           "weight": 0.72
         },
         {
-          "days": -197,
+          "days": -198,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1tC6hr1QiRdiegnxdJjAf0WkOE-XfZwEI/view\" target=\"_blank\">Zenith Research</a>",
@@ -19833,7 +19844,7 @@
           "weight": 0.72
         },
         {
-          "days": -213,
+          "days": -214,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://tippinsights.com/league-of-american-workers-survey-michigan/\" target=\"_blank\">TIPP</a>",
@@ -19846,7 +19857,7 @@
           "weight": 0.72
         },
         {
-          "days": -231,
+          "days": -232,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.realclearpolitics.com/docs/2026/MIRS-MITCHELL_MI_Poll_Press_Release_5-13-2026_425PM_A.pdf\" target=\"_blank\">Mitchell Research</a>",
@@ -19859,7 +19870,7 @@
           "weight": 0.72
         },
         {
-          "days": -233,
+          "days": -234,
           "margin": -5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.detroitchamber.com/wp-content/uploads/2026/05/DRC_Glengariff-Group_2026-Mackinac-Policy-Conference_POLITICAL-REPORT.pdf\" target=\"_blank\">Glengariff Group</a>",
@@ -19872,7 +19883,7 @@
           "weight": 0.72
         },
         {
-          "days": -336,
+          "days": -337,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/michigan-2026-poll-crowded-democratic-senate-primary-remains-wide-open/\" target=\"_blank\">Emerson College</a>",
@@ -19885,7 +19896,7 @@
           "weight": 0.72
         },
         {
-          "days": -351,
+          "days": -352,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.clickondetroit.com/news/local/2026/01/14/poll-michigan-voters-appear-to-favor-candidate-mike-rogers-for-us-senate/\" target=\"_blank\">Glengariff Group</a>",
@@ -19898,7 +19909,7 @@
           "weight": 0.72
         },
         {
-          "days": -394,
+          "days": -395,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://mirs-polls.s3.us-east-2.amazonaws.com/c7ba70f28c3812c553cbf07db509f469.pdf\" target=\"_blank\">Mitchell Research</a>",
@@ -19911,7 +19922,7 @@
           "weight": 0.72
         },
         {
-          "days": -420,
+          "days": -421,
           "margin": -14,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1IXMRqu8XUE5k6Ao5G74CabOQMWKDxqAg/view\" target=\"_blank\">Rosetta Stone</a>",
@@ -19924,7 +19935,7 @@
           "weight": 0.72
         },
         {
-          "days": -582,
+          "days": -583,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.detroitchamber.com/wp-content/uploads/2025/05/Detroit-Regional-Chamber_Glengariff-Group_May-2025-Political-Survey-Report.pdf\" target=\"_blank\">Glengariff Group</a>",
@@ -20071,13 +20082,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 4.279357248086266,
+      "margin": 4.279163310107621,
       "error": 8.215,
-      "demProbability": 0.6582755,
-      "pollMargin": 3.5192614278939427,
+      "demProbability": 0.65645325,
+      "pollMargin": 3.518379891627374,
       "pollSignal": {
-        "margin": 3.5192614278939427,
-        "totalWeight": 16.190083782953042,
+        "margin": 3.518379891627374,
+        "totalWeight": 16.071330442386067,
         "pollCount": 57,
         "pollsters": 57,
         "blendWeight": 0.22
@@ -20186,22 +20197,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.6582755,
+      "winnerProbability": 0.65645325,
       "competitive": true,
       "displayName": "Michigan Senate",
       "summary": "Open-seat race with a Democratic edge in the current forecast.",
-      "tippingPower": 0.1784483930310502,
-      "demTippingPower": 0.09885,
-      "repTippingPower": 0.0405,
+      "tippingPower": 0.18059904068768612,
+      "demTippingPower": 0.098425,
+      "repTippingPower": 0.042425,
       "uncertaintyBadges": [
         "primary unresolved"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.642047625
-        },
         {
           "date": "2026-07-05",
           "dem": 0.64492875
@@ -20917,13 +20924,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.6582755
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.65645325
         }
       ],
       "movement": {
-        "sinceLastRun": 0.3,
-        "sinceWeek": -2.7,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.2,
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -21025,7 +21036,7 @@
       },
       "margin": 5.921533154838506,
       "error": 8.645,
-      "demProbability": 0.7151265,
+      "demProbability": 0.71658675,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -21127,13 +21138,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.7151265,
+      "winnerProbability": 0.71658675,
       "competitive": true,
       "displayName": "Minnesota Senate",
       "summary": "Open-seat race with a Democratic edge in the current forecast.",
-      "tippingPower": 0.05642378509932134,
-      "demTippingPower": 0.10335,
-      "repTippingPower": 0.03555,
+      "tippingPower": 0.05603222400877799,
+      "demTippingPower": 0.1039,
+      "repTippingPower": 0.03425,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -21141,10 +21152,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.7312635000000001
-        },
         {
           "date": "2026-07-05",
           "dem": 0.73703025
@@ -21860,13 +21867,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.7151265
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.71658675
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -3.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": -0.3,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -21979,7 +21990,7 @@
       },
       "margin": -16.528007126080865,
       "error": 5.75,
-      "demProbability": 0.019056,
+      "demProbability": 0.020016,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -22078,22 +22089,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.980944,
+      "winnerProbability": 0.979984,
       "competitive": false,
       "displayName": "Mississippi Senate",
       "summary": "Cindy Hyde-Smith is the Republican incumbent; the current forecast gives Republicans a 98% chance.",
-      "tippingPower": 0.010194529276817738,
-      "demTippingPower": 0.0008,
-      "repTippingPower": 0.13235,
+      "tippingPower": 0.010364618785317586,
+      "demTippingPower": 0.00095,
+      "repTippingPower": 0.1312,
       "uncertaintyBadges": [
         "thin polling"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.019271999999999997
-        },
         {
           "date": "2026-07-05",
           "dem": 0.017039999999999996
@@ -22809,13 +22816,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.019056
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.020016
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -0.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": 0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -22938,7 +22949,7 @@
       },
       "margin": -7.038554191691534,
       "error": 8.135,
-      "demProbability": 0.225432,
+      "demProbability": 0.22624799999999998,
       "pollMargin": -6.6763577497973765,
       "pollSignal": {
         "margin": -6.6763577497973765,
@@ -23078,23 +23089,19 @@
         }
       ],
       "winnerParty": "R",
-      "winnerProbability": 0.774568,
+      "winnerProbability": 0.773752,
       "competitive": false,
       "displayName": "Montana Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.0790645208167691,
-      "demTippingPower": 0.02925,
-      "repTippingPower": 0.109875,
+      "tippingPower": 0.0794787183328023,
+      "demTippingPower": 0.030075,
+      "repTippingPower": 0.1096,
       "uncertaintyBadges": [
         "primary unresolved",
         "independent factor"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.23856
-        },
         {
           "date": "2026-07-05",
           "dem": 0.240528
@@ -23810,19 +23817,19 @@
         {
           "date": "2026-12-31",
           "dem": 0.225432
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.22624799999999998
         }
       ],
       "movement": {
         "sinceLastRun": 0.1,
-        "sinceWeek": -2.6,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": 0.4,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": [
-        {
-          "date": "2026-07-04",
-          "Seth Bodnar": 0.367
-        },
         {
           "date": "2026-07-05",
           "Seth Bodnar": 0.3694
@@ -24538,6 +24545,10 @@
         {
           "date": "2026-12-31",
           "Seth Bodnar": 0.351
+        },
+        {
+          "date": "2027-01-01",
+          "Seth Bodnar": 0.352
         }
       ]
     },
@@ -24575,7 +24586,7 @@
           59
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollstergraph.com/poll/exclusive-atlas-us-nc-20261101-senate\" target=\"_blank\">AtlasIntel</a>",
@@ -24588,7 +24599,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears\" target=\"_blank\">East Carolina Univ.</a>",
@@ -24601,7 +24612,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_nc_20261026_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -24614,7 +24625,7 @@
           "weight": 1.06
         },
         {
-          "days": -64,
+          "days": -65,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.highpoint.edu/blog/2026/10/hpu-yougov-poll-north-carolina-likely-voters-weigh-in-on-u-s-senate-race-and-more/\" target=\"_blank\">High Point Univ.</a>",
@@ -24627,7 +24638,7 @@
           "weight": 1.06
         },
         {
-          "days": -66,
+          "days": -67,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley\" target=\"_blank\">Quantus Insights</a>",
@@ -24640,7 +24651,7 @@
           "weight": 1.06
         },
         {
-          "days": -70,
+          "days": -71,
           "margin": 10,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/wp-content/uploads/2026/10/H25035-CJ-NC-Oct26-Toplines.pdf\" target=\"_blank\">Harper Polling</a>",
@@ -24653,7 +24664,7 @@
           "weight": 0.72
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/nc-u-s-senate/\" target=\"_blank\">ActiVote</a>",
@@ -24666,7 +24677,7 @@
           "weight": 0.72
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/10/Elon-Poll-news-release-10-20-26.pdf\" target=\"_blank\">YouGov</a>",
@@ -24679,7 +24690,7 @@
           "weight": 0.72
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": 10,
           "source": "270toWin",
           "pollster": "<a href=\"https://docs.google.com/document/d/1nVWsUhnA6dAlqOgHS2j2K6kFoJLJFjQbkN8KAXhyK0s/edit?tab=t.0\" target=\"_blank\">Change Research</a>",
@@ -24692,7 +24703,7 @@
           "weight": 0.72
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.wral.com/news/nccapitol/wral-nc-us-senate-poll-cooper-whatley-tillis-trump-stein-approval-midterm-october-2026/\" target=\"_blank\">SurveyUSA</a>",
@@ -24705,7 +24716,7 @@
           "weight": 0.72
         },
         {
-          "days": -80,
+          "days": -81,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/news/nc-senate-gen-1011/\" target=\"_blank\">Trafalgar Group</a>",
@@ -24718,7 +24729,7 @@
           "weight": 0.72
         },
         {
-          "days": -84,
+          "days": -85,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points\" target=\"_blank\">East Carolina Univ.</a>",
@@ -24731,7 +24742,7 @@
           "weight": 0.72
         },
         {
-          "days": -92,
+          "days": -93,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.catawba.edu/news/all-news/2026/yougov-39/\" target=\"_blank\">Catawba College</a>",
@@ -24744,7 +24755,7 @@
           "weight": 0.72
         },
         {
-          "days": -94,
+          "days": -95,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-north-carolina.doi.10.26419-2fres.01065.019.pdf\" target=\"_blank\">AARP</a>",
@@ -24757,7 +24768,7 @@
           "weight": 0.72
         },
         {
-          "days": -97,
+          "days": -98,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.commoncause.org/north-carolina/wp-content/uploads/2026/09/CCNC-Sep-2026-Poll-Release-1.pdf\" target=\"_blank\">Opinion Diagnostics</a>",
@@ -24770,7 +24781,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.highpoint.edu/src/files/2023/08/HPUPoll127MemoA-1.pdf\" target=\"_blank\">High Point Univ.</a>",
@@ -24783,7 +24794,7 @@
           "weight": 0.72
         },
         {
-          "days": -99,
+          "days": -100,
           "margin": 12,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_nc_20260915.pdf\" target=\"_blank\">YouGov</a>",
@@ -24796,7 +24807,7 @@
           "weight": 0.72
         },
         {
-          "days": -99,
+          "days": -100,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/roy-cooper-leads-michael-whatley-by-five-in-north-carolina\" target=\"_blank\">Quantus Insights</a>",
@@ -24809,7 +24820,7 @@
           "weight": 0.72
         },
         {
-          "days": -104,
+          "days": -105,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/nc-top-line-tabs/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -24822,7 +24833,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 15,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/wp-content/uploads/2026/09/H24747-CJ-NC-Sept26-Toplines.pdf\" target=\"_blank\">Harper Polling</a>",
@@ -24835,7 +24846,7 @@
           "weight": 0.72
         },
         {
-          "days": -111,
+          "days": -112,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/news/nc-general-senate-0911/\" target=\"_blank\">Trafalgar Group</a>",
@@ -24848,7 +24859,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-7-points\" target=\"_blank\">East Carolina Univ.</a>",
@@ -24861,7 +24872,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/09/Elon-University-Poll-NR-9-10-26.pdf\" target=\"_blank\">Elon University</a>",
@@ -24874,7 +24885,7 @@
           "weight": 0.72
         },
         {
-          "days": -132,
+          "days": -133,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.highpoint.edu/src/files/2023/08/HPU-Poll-126-Memo-08192026.pdf\" target=\"_blank\">High Point Univ.</a>",
@@ -24887,7 +24898,7 @@
           "weight": 0.72
         },
         {
-          "days": -140,
+          "days": -141,
           "margin": 13,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/wp-content/uploads/2026/08/H24463-CJ-NC-Aug26-Toplines.pdf\" target=\"_blank\">Harper Polling</a>",
@@ -24900,7 +24911,7 @@
           "weight": 0.72
         },
         {
-          "days": -141,
+          "days": -142,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/08/Elon-Poll-1-fall-2026-NR-V3-8-12-26.pdf\" target=\"_blank\">Elon University</a>",
@@ -24913,7 +24924,7 @@
           "weight": 0.72
         },
         {
-          "days": -144,
+          "days": -145,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://docs.google.com/document/d/1LcCeYvR_7KGaHSeuZliuaEZVfY1k23d9NJRK2nrCuWw/edit?tab=t.0\" target=\"_blank\">Change Research</a>",
@@ -24926,7 +24937,7 @@
           "weight": 0.72
         },
         {
-          "days": -147,
+          "days": -148,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://garypearcenc.substack.com/p/cooper-up-by-9-trump-still-slumps?utm_source=substack&utm_medium=email\" target=\"_blank\">Change Research</a>",
@@ -24939,7 +24950,7 @@
           "weight": 0.72
         },
         {
-          "days": -155,
+          "days": -156,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/fox_july-23-27-2026_north-carolina_topline_july-29-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -24952,7 +24963,7 @@
           "weight": 0.72
         },
         {
-          "days": -171,
+          "days": -172,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.publicpolicypolling.com/polls/cooper-leads-but-whatley-has-a-path/\" target=\"_blank\">Public Policy Polling</a>",
@@ -24965,7 +24976,7 @@
           "weight": 0.72
         },
         {
-          "days": -183,
+          "days": -184,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-north-carolina-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -24978,7 +24989,7 @@
           "weight": 0.72
         },
         {
-          "days": -191,
+          "days": -192,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.catawba.edu/news/all-news/2026/yougov-27/\" target=\"_blank\">Catawba College</a>",
@@ -24991,7 +25002,7 @@
           "weight": 0.72
         },
         {
-          "days": -227,
+          "days": -228,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://docs.google.com/document/d/1479FIRi2p6IOMOKZoOtgAZ1V0AKzkB3zmY3QyYKJZ6o/edit?tab=t.0\" target=\"_blank\">Change Research</a>",
@@ -25004,7 +25015,7 @@
           "weight": 0.72
         },
         {
-          "days": -231,
+          "days": -232,
           "margin": 11,
           "source": "270toWin",
           "pollster": "<a href=\"https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/8/85/885dfc5a-352d-4949-8a33-aad807ecee4c/6a05ccdfa3461.pdf.pdf\" target=\"_blank\">Harper Polling</a>",
@@ -25017,7 +25028,7 @@
           "weight": 0.72
         },
         {
-          "days": -246,
+          "days": -247,
           "margin": 9,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thecentersquare.com/north_carolina/article_b415645c-a5af-47b5-970f-1d8cc9a64480.html\" target=\"_blank\">Opinion Diagnostics</a>",
@@ -25030,7 +25041,7 @@
           "weight": 0.72
         },
         {
-          "days": -258,
+          "days": -259,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.highpoint.edu/src/files/2023/08/HPU-Poll-120-Memo-1.pdf\" target=\"_blank\">High Point Univ.</a>",
@@ -25043,7 +25054,7 @@
           "weight": 0.72
         },
         {
-          "days": -273,
+          "days": -274,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/north-carolina-2026-democrats-hold-early-edge#ddfaccf9-bede-412a-8ce9-6f9ddda07554\" target=\"_blank\">Quantus Insights</a>",
@@ -25056,7 +25067,7 @@
           "weight": 0.72
         },
         {
-          "days": -275,
+          "days": -276,
           "margin": 14,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.catawba.edu/news/all-news/2026/yougov-24/\" target=\"_blank\">Catawba College</a>",
@@ -25069,7 +25080,7 @@
           "weight": 0.72
         },
         {
-          "days": -279,
+          "days": -280,
           "margin": 18,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1KYLVbXLlE9HlmFQX8UX49KjR6xUQyQo_/view\" target=\"_blank\">Nexus/Strategic Partners Solutions</a>",
@@ -25082,7 +25093,7 @@
           "weight": 0.72
         },
         {
-          "days": -280,
+          "days": -281,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/polls/march-2026-roy-cooper-leads-michael-whatley-in-senate-race-by-nearly-8-points/\" target=\"_blank\">Harper Polling</a>",
@@ -25095,7 +25106,7 @@
           "weight": 0.72
         },
         {
-          "days": -290,
+          "days": -291,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://e1.nmcdn.io/assets/ppp/wp-content/uploads/2026/03/NorthCarolinaResults31626.pdf\" target=\"_blank\">Public Policy Polling</a>",
@@ -25108,7 +25119,7 @@
           "weight": 0.72
         },
         {
-          "days": -314,
+          "days": -315,
           "margin": 10,
           "source": "270toWin",
           "pollster": "<a href=\"https://docs.google.com/document/d/1n3RgdfLuny5YYffvdqdPLn4b5lFnsS1YnAMgftIkbUk/edit?tab=t.0\" target=\"_blank\">Change Research</a>",
@@ -25121,7 +25132,7 @@
           "weight": 0.72
         },
         {
-          "days": -413,
+          "days": -414,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/cooper-widens-lead-over-whatley-in-new-cj-poll/\" target=\"_blank\">Harper Polling</a>",
@@ -25134,7 +25145,7 @@
           "weight": 0.72
         },
         {
-          "days": -469,
+          "days": -470,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.carolinajournal.com/wp-content/uploads/2025/09/H23315-CJ-NC-Sept25-Toplines.pdf\" target=\"_blank\">Harper Polling</a>",
@@ -25147,7 +25158,7 @@
           "weight": 0.72
         },
         {
-          "days": -517,
+          "days": -518,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley/\" target=\"_blank\">Emerson College</a>",
@@ -25160,7 +25171,7 @@
           "weight": 0.72
         },
         {
-          "days": -518,
+          "days": -519,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://irp.cdn-website.com/07e08705/files/uploaded/PollSummary_NC-US-Senate_07-31-2025.pdf\" target=\"_blank\">Victory Insights</a>",
@@ -25318,13 +25329,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 9.888826472608569,
+      "margin": 9.888075222005053,
       "error": 5.8,
-      "demProbability": 0.884828625,
-      "pollMargin": 9.499388890285571,
+      "demProbability": 0.88181875,
+      "pollMargin": 9.495974114815041,
       "pollSignal": {
-        "margin": 9.499388890285571,
-        "totalWeight": 11.356651170932036,
+        "margin": 9.495974114815041,
+        "totalWeight": 11.275342507037484,
         "pollCount": 50,
         "pollsters": 50,
         "blendWeight": 0.22
@@ -25424,22 +25435,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.884828625,
+      "winnerProbability": 0.88181875,
       "competitive": false,
       "displayName": "North Carolina Senate",
       "summary": "Open-seat race with a Democratic edge in the current forecast.",
-      "tippingPower": 0.09399623679720302,
-      "demTippingPower": 0.12385,
-      "repTippingPower": 0.0076,
+      "tippingPower": 0.0953437230417737,
+      "demTippingPower": 0.124275,
+      "repTippingPower": 0.007575,
       "uncertaintyBadges": [
         "stable inputs"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.90171795
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9000463000000001
@@ -26155,13 +26162,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.884828625
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.88181875
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -1.6,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.3,
+        "sinceWeek": -0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -26199,7 +26210,7 @@
           44
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": -4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.grayhouse.com/post/grayhouse-poll-ricketts-leads-in-nebraska-by-4\" target=\"_blank\">Grayhouse</a>",
@@ -26212,7 +26223,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20261026_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -26225,7 +26236,7 @@
           "weight": 1.06
         },
         {
-          "days": -61,
+          "days": -62,
           "margin": -5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/10/31/polls/times-siena-ne-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -26238,7 +26249,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/10/NetChoice-October-2026-Antitrust-Tech-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -26251,7 +26262,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_100926.pdf\" target=\"_blank\">National Public Affairs</a>",
@@ -26264,7 +26275,7 @@
           "weight": 1.06
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -26277,7 +26288,7 @@
           "weight": 0.72
         },
         {
-          "days": -90,
+          "days": -91,
           "margin": -5,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/ne/\" target=\"_blank\">co/efficient</a>",
@@ -26290,7 +26301,7 @@
           "weight": 0.72
         },
         {
-          "days": -108,
+          "days": -109,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://results.surveyusa.com/client/PollReport.aspx?g=d94236a7-5861-4b7f-9d81-d5a81ab786cc\" target=\"_blank\">SurveyUSA</a>",
@@ -26303,7 +26314,7 @@
           "weight": 0.72
         },
         {
-          "days": -234,
+          "days": -235,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.tavernresearch.com/research-and-writings/nebraska-senate-poll\" target=\"_blank\">Tavern Research</a>",
@@ -26316,7 +26327,7 @@
           "weight": 0.72
         }
       ],
-      "note": "Special election with Republicans at 72% in the current forecast.",
+      "note": "Special election with Republicans at 71% in the current forecast.",
       "nationalPolling": 0.20475000000000002,
       "sourceInputs": {
         "openFec": {
@@ -26465,13 +26476,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": -4.897895556899153,
+      "margin": -4.898585260808331,
       "error": 7.05,
-      "demProbability": 0.283488,
-      "pollMargin": -2.116379320875372,
+      "demProbability": 0.28519199999999995,
+      "pollMargin": -2.1195143386443656,
       "pollSignal": {
-        "margin": -2.116379320875372,
-        "totalWeight": 4.56179878386225,
+        "margin": -2.1195143386443656,
+        "totalWeight": 4.532747726955877,
         "pollCount": 13,
         "pollsters": 13,
         "blendWeight": 0.22
@@ -26578,22 +26589,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.716512,
+      "winnerProbability": 0.7148080000000001,
       "competitive": true,
       "displayName": "Nebraska Senate",
-      "summary": "Special election with Republicans at 72% in the current forecast.",
-      "tippingPower": 0.09220601034008483,
-      "demTippingPower": 0.0378,
-      "repTippingPower": 0.104275,
+      "summary": "Special election with Republicans at 71% in the current forecast.",
+      "tippingPower": 0.09264899827298985,
+      "demTippingPower": 0.038575,
+      "repTippingPower": 0.103925,
       "uncertaintyBadges": [
         "independent factor"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.315792
-        },
         {
           "date": "2026-07-05",
           "dem": 0.314664
@@ -27309,13 +27316,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.283488
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.28519199999999995
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -3.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.2,
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -27349,7 +27360,7 @@
           54
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollstergraph.com/poll/exclusive-atlas-us-nh-20261101-senate\" target=\"_blank\">AtlasIntel</a>",
@@ -27362,7 +27373,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 12,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=2010&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27375,7 +27386,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx\" target=\"_blank\">UMass Lowell</a>",
@@ -27388,7 +27399,7 @@
           "weight": 1.06
         },
         {
-          "days": -70,
+          "days": -71,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-democrats-leading-congressional-races-affordability-concerns-shape-election-landscape\" target=\"_blank\">Saint Anselm College</a>",
@@ -27401,7 +27412,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://backend.natpublicaffairs.com/media/NH_General_Election_Memo_101526.2.pdf\" target=\"_blank\">National Public Affairs</a>",
@@ -27414,7 +27425,7 @@
           "weight": 1.06
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/pri/topics/voter-research/politics/2026-midterm-election-poll-new-hampshire/\" target=\"_blank\">Saint Anselm College</a>",
@@ -27427,7 +27438,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_nh_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -27440,7 +27451,7 @@
           "weight": 0.72
         },
         {
-          "days": -95,
+          "days": -96,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/NH-Midterms-Survey-Report-0927.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -27453,7 +27464,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=2004&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27466,7 +27477,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/09/24/polls/times-siena-poll-nh-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -27479,7 +27490,7 @@
           "weight": 0.72
         },
         {
-          "days": -104,
+          "days": -105,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-national-u-s-senate-surveys-n-c-cooper-48-whatley-43-mi-elsayed-47-rogers-45-nh-pappas-48-sununu-40/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -27492,7 +27503,7 @@
           "weight": 0.72
         },
         {
-          "days": -108,
+          "days": -109,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/nh/\" target=\"_blank\">co/efficient</a>",
@@ -27505,7 +27516,7 @@
           "weight": 0.72
         },
         {
-          "days": -127,
+          "days": -128,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1987&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27518,7 +27529,7 @@
           "weight": 0.72
         },
         {
-          "days": -133,
+          "days": -134,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/saint-anselm-aug-2026.pdf\" target=\"_blank\">Saint Anselm College</a>",
@@ -27531,7 +27542,7 @@
           "weight": 0.72
         },
         {
-          "days": -184,
+          "days": -185,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1973&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27544,7 +27555,7 @@
           "weight": 0.72
         },
         {
-          "days": -184,
+          "days": -185,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/saint-anselm-june-2026.pdf\" target=\"_blank\">Saint Anselm College</a>",
@@ -27557,7 +27568,7 @@
           "weight": 0.72
         },
         {
-          "days": -252,
+          "days": -253,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1943&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27570,7 +27581,7 @@
           "weight": 0.72
         },
         {
-          "days": -280,
+          "days": -281,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/new-hampshire-2026-sununu-leads-gop-nomination-ties-pappas-for-senate/\" target=\"_blank\">Emerson College</a>",
@@ -27583,7 +27594,7 @@
           "weight": 0.72
         },
         {
-          "days": -283,
+          "days": -284,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.anselm.edu/sites/default/files/2026-03/SACSC_NHRV_0326.pdf\" target=\"_blank\">Saint Anselm College</a>",
@@ -27596,7 +27607,7 @@
           "weight": 0.72
         },
         {
-          "days": -344,
+          "days": -345,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1921&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27609,7 +27620,7 @@
           "weight": 0.72
         },
         {
-          "days": -361,
+          "days": -362,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://acrobat.adobe.com/id/urn:aaid:sc:US:bd0b0e63-78b9-426d-b30f-1696edd951f6\" target=\"_blank\">NH Journal</a>",
@@ -27622,7 +27633,7 @@
           "weight": 0.72
         },
         {
-          "days": -402,
+          "days": -403,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/Saint-Anselm-NH-1125.pdf\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27635,7 +27646,7 @@
           "weight": 0.72
         },
         {
-          "days": -442,
+          "days": -443,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://coefficient.org/new-hampshire-us-senate-2026-general-election/\" target=\"_blank\">co/efficient</a>",
@@ -27648,7 +27659,7 @@
           "weight": 0.72
         },
         {
-          "days": -458,
+          "days": -459,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1887&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -27661,7 +27672,7 @@
           "weight": 0.72
         },
         {
-          "days": -472,
+          "days": -473,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://coefficient.org/wp-content/uploads/2025/09/NH-U.S.-Senate-General-Election-2026.pdf\" target=\"_blank\">co/efficient</a>",
@@ -27808,13 +27819,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 8.608305503845374,
+      "margin": 8.607547707647841,
       "error": 7.305,
-      "demProbability": 0.83037725,
-      "pollMargin": 6.198165363557719,
+      "demProbability": 0.8320190000000001,
+      "pollMargin": 6.1947208353871135,
       "pollSignal": {
-        "margin": 6.198165363557719,
-        "totalWeight": 7.471447310301879,
+        "margin": 6.1947208353871135,
+        "totalWeight": 7.419230619350345,
         "pollCount": 28,
         "pollsters": 28,
         "blendWeight": 0.22
@@ -27910,22 +27921,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.83037725,
+      "winnerProbability": 0.8320190000000001,
       "competitive": false,
       "displayName": "New Hampshire Senate",
       "summary": "Open-seat race with a Democratic edge in the current forecast.",
-      "tippingPower": 0.10009278809900893,
-      "demTippingPower": 0.11645,
-      "repTippingPower": 0.0169,
+      "tippingPower": 0.10069633940543912,
+      "demTippingPower": 0.117375,
+      "repTippingPower": 0.0173,
       "uncertaintyBadges": [
         "primary unresolved"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.8493071249999999
-        },
         {
           "date": "2026-07-05",
           "dem": 0.8542323749999999
@@ -28641,13 +28648,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.83037725
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.8320190000000001
         }
       ],
       "movement": {
-        "sinceLastRun": -0.4,
-        "sinceWeek": -2.8,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.2,
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -28749,7 +28760,7 @@
       },
       "margin": 17.69816072682995,
       "error": 6.9,
-      "demProbability": 0.97756595,
+      "demProbability": 0.9758444000000001,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -28857,13 +28868,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.97756595,
+      "winnerProbability": 0.9758444000000001,
       "competitive": false,
       "displayName": "New Jersey Senate",
       "summary": "Cory Booker is the Democratic incumbent; the current forecast gives Democrats a 98% chance.",
-      "tippingPower": 0.017026692508824944,
-      "demTippingPower": 0.1268,
-      "repTippingPower": 0.00095,
+      "tippingPower": 0.01775598783888882,
+      "demTippingPower": 0.127375,
+      "repTippingPower": 0.001125,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -28871,10 +28882,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9806847000000001
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9798364
@@ -29590,13 +29597,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.97756595
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.9758444000000001
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -0.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.2,
+        "sinceWeek": -0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -29698,7 +29709,7 @@
       },
       "margin": 17.199300601957088,
       "error": 6.9,
-      "demProbability": 0.9739482,
+      "demProbability": 0.97367375,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -29787,13 +29798,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.9739482,
+      "winnerProbability": 0.97367375,
       "competitive": false,
       "displayName": "New Mexico Senate",
       "summary": "Ben Ray Lujan is the Democratic incumbent; the current forecast gives Democrats a 97% chance.",
-      "tippingPower": 0.01841464773561052,
-      "demTippingPower": 0.127025,
-      "repTippingPower": 0.001425,
+      "tippingPower": 0.018570022038310357,
+      "demTippingPower": 0.127475,
+      "repTippingPower": 0.0014,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -29801,10 +29812,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.97696715
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9787885000000001
@@ -30520,13 +30527,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.9739482
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.97367375
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -30565,7 +30576,7 @@
           51
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and\" target=\"_blank\">Emerson College</a>",
@@ -30578,7 +30589,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollstergraph.com/poll/exclusive-atlas-us-oh-20261101-senate\" target=\"_blank\">AtlasIntel</a>",
@@ -30591,7 +30602,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/11/OH-Midterms-Report-1102.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -30604,7 +30615,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/01/midterms-2026-one/\" target=\"_blank\">ResearchCo</a>",
@@ -30617,7 +30628,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/final-insideradvantage-ohio-survey-brown-49-husted-47-acton-49-ramaswamy-46/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -30630,7 +30641,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -30643,7 +30654,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20261026_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -30656,7 +30667,7 @@
           "weight": 1.06
         },
         {
-          "days": -61,
+          "days": -62,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/oh-u-s-senate/2026-10-31/\" target=\"_blank\">ActiVote</a>",
@@ -30669,7 +30680,7 @@
           "weight": 1.06
         },
         {
-          "days": -64,
+          "days": -65,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_28_2026_ohio_statewide_marginals.pdf\" target=\"_blank\">Siena College</a>",
@@ -30682,7 +30693,7 @@
           "weight": 0.72
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/10/NetChoice-October-2026-Antitrust-Tech-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -30695,7 +30706,7 @@
           "weight": 1.06
         },
         {
-          "days": -69,
+          "days": -70,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -30708,7 +30719,7 @@
           "weight": 0.72
         },
         {
-          "days": -70,
+          "days": -71,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf?_gl=1*142lbhu*_ga*MTc0MDg1MTk3NS4xNzkwNjEwNDU4*_ga_63PBDVY13H*czE3OTI2OTIyOTUkbzIkZzAkdDE3OTI2OTIyOTUkajYwJGwwJGgw\" target=\"_blank\">Verasight</a>",
@@ -30721,7 +30732,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october\" target=\"_blank\">New River / GSG</a>",
@@ -30734,7 +30745,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_ohio_topline_october-21-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -30747,7 +30758,7 @@
           "weight": 0.72
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-october-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -30760,7 +30771,7 @@
           "weight": 0.72
         },
         {
-          "days": -74,
+          "days": -75,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/oh-u-s-senate/2026-10-18/\" target=\"_blank\">ActiVote</a>",
@@ -30773,7 +30784,7 @@
           "weight": 0.72
         },
         {
-          "days": -76,
+          "days": -77,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1030&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -30786,7 +30797,7 @@
           "weight": 0.72
         },
         {
-          "days": -84,
+          "days": -85,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://edition.cnn.com/2026/10/08/politics/cnn-polls-ohio-iowa-senate-governor-midterms\" target=\"_blank\">CNN / SSRS</a>",
@@ -30799,7 +30810,7 @@
           "weight": 0.72
         },
         {
-          "days": -84,
+          "days": -85,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://battlegrounds.coefficient.org/oh/\" target=\"_blank\">co/efficient</a>",
@@ -30812,7 +30823,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -30825,7 +30836,7 @@
           "weight": 0.72
         },
         {
-          "days": -89,
+          "days": -90,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-ohio-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -30838,7 +30849,7 @@
           "weight": 0.72
         },
         {
-          "days": -90,
+          "days": -91,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-ohio-senate-race-narrows-to-brown-up-by-one/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -30851,7 +30862,7 @@
           "weight": 0.72
         },
         {
-          "days": -92,
+          "days": -93,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/9_30_2026_ohio_statewide_marginals_embargoed_part_2.pdf\" target=\"_blank\">Suffolk University</a>",
@@ -30864,7 +30875,7 @@
           "weight": 0.72
         },
         {
-          "days": -93,
+          "days": -94,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-september-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -30877,7 +30888,7 @@
           "weight": 0.72
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/brown-and-husted-deadlocked-in-ohio-senate-race\" target=\"_blank\">Quantus Insights</a>",
@@ -30890,7 +30901,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/OH-Midterms-Full-Report-0917.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -30903,7 +30914,7 @@
           "weight": 0.72
         },
         {
-          "days": -106,
+          "days": -107,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1027&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -30916,7 +30927,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/top-line-tabs-ohio/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -30929,7 +30940,7 @@
           "weight": 0.72
         },
         {
-          "days": -140,
+          "days": -141,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/08/fox_august-6-10-2026_ohio_topline_august-13-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -30942,7 +30953,7 @@
           "weight": 0.72
         },
         {
-          "days": -183,
+          "days": -184,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-ohio-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -30955,7 +30966,7 @@
           "weight": 0.72
         },
         {
-          "days": -189,
+          "days": -190,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-ohio.doi.10.26419-2fres.01065.001.pdf\" target=\"_blank\">AARP</a>",
@@ -30968,7 +30979,7 @@
           "weight": 0.72
         },
         {
-          "days": -211,
+          "days": -212,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/06/fox_may-28-june-1-2026_complete_ohio_topline_june-3-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -30981,7 +30992,7 @@
           "weight": 0.72
         },
         {
-          "days": -254,
+          "days": -255,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://netchoice.org/wp-content/uploads/2026/04/NetChoice-Apr-2026-National-Antitrust-Survey-Topline.pdf\" target=\"_blank\">Echelon Insights</a>",
@@ -30994,7 +31005,7 @@
           "weight": 0.72
         },
         {
-          "days": -255,
+          "days": -256,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1021&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -31007,7 +31018,7 @@
           "weight": 0.72
         },
         {
-          "days": -290,
+          "days": -291,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/quantus-insights-ohio-voters-signal-competitive-2026-environment\" target=\"_blank\">Quantus Insights</a>",
@@ -31020,7 +31031,7 @@
           "weight": 0.72
         },
         {
-          "days": -296,
+          "days": -297,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://theoec.org/wp-content/uploads/2026/03/OEC-Ohio-Survey-Results-2026.pdf\" target=\"_blank\">EMC Research</a>",
@@ -31033,7 +31044,7 @@
           "weight": 0.72
         },
         {
-          "days": -296,
+          "days": -297,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.politico.com/f/?id=0000019c-dc55-d6f4-a9ff-dd5519a30000\" target=\"_blank\">OnMessage</a>",
@@ -31046,7 +31057,7 @@
           "weight": 0.72
         },
         {
-          "days": -385,
+          "days": -386,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/\" target=\"_blank\">Emerson College</a>",
@@ -31059,7 +31070,7 @@
           "weight": 0.72
         },
         {
-          "days": -440,
+          "days": -441,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1013&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -31072,7 +31083,7 @@
           "weight": 0.72
         },
         {
-          "days": -496,
+          "days": -497,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/ohio-2026/\" target=\"_blank\">Emerson College</a>",
@@ -31085,7 +31096,7 @@
           "weight": 0.72
         },
         {
-          "days": -611,
+          "days": -612,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1010&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -31098,7 +31109,7 @@
           "weight": 0.72
         },
         {
-          "days": -667,
+          "days": -668,
           "margin": -6,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1007&context=depo\" target=\"_blank\">Bowling Green Univ.</a>",
@@ -31256,13 +31267,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 2.980978230836632,
+      "margin": 2.9806322905189706,
       "error": 8.8,
-      "demProbability": 0.60050525,
-      "pollMargin": 2.7356583491230757,
+      "demProbability": 0.6068585,
+      "pollMargin": 2.7340858931337064,
       "pollSignal": {
-        "margin": 2.7356583491230757,
-        "totalWeight": 13.170887511391332,
+        "margin": 2.7340858931337064,
+        "totalWeight": 13.075228002129043,
         "pollCount": 46,
         "pollsters": 46,
         "blendWeight": 0.22
@@ -31361,22 +31372,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.60050525,
+      "winnerProbability": 0.6068585,
       "competitive": true,
       "displayName": "Ohio Senate",
       "summary": "Sherrod Brown and Jon Husted start close to even; the current probability margin is D+3.0 pts.",
-      "tippingPower": 0.2555258132800757,
-      "demTippingPower": 0.090975,
-      "repTippingPower": 0.050025,
+      "tippingPower": 0.25513949130252206,
+      "demTippingPower": 0.091525,
+      "repTippingPower": 0.04965,
       "uncertaintyBadges": [
         "stable inputs"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.5988553750000001
-        },
         {
           "date": "2026-07-05",
           "dem": 0.605578
@@ -32092,13 +32099,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.60050525
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.6068585
         }
       ],
       "movement": {
-        "sinceLastRun": 0.3,
-        "sinceWeek": -3.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.6,
+        "sinceWeek": 0.2,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -32125,19 +32136,19 @@
         "openFec": {
           "demReceipts": 651641.77,
           "repReceipts": 14468288.53,
-          "otherReceipts": 15902.61,
+          "otherReceipts": 19027.01,
           "demDisbursements": 634358.5700000001,
           "repDisbursements": 11139644.7,
-          "otherDisbursements": 14306.54,
+          "otherDisbursements": 18575.02,
           "demCash": 18219.54,
           "repCash": 3513051.72,
-          "otherCash": 1596.07,
+          "otherCash": 451.99,
           "demDebts": 75000,
           "repDebts": 56104.47,
           "otherDebts": 0,
           "demIndividual": 556630.75,
           "repIndividual": 2565506.64,
-          "otherIndividual": 12240,
+          "otherIndividual": 12630.21,
           "candidates": 19,
           "coverageEndDate": "06/30/2026",
           "demFinanceLabel": "Democratic side",
@@ -32200,7 +32211,7 @@
       },
       "margin": -22.5501746057583,
       "error": 7.075000000000001,
-      "demProbability": 0.006383999999999999,
+      "demProbability": 0.0062640000000000005,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -32301,13 +32312,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.993616,
+      "winnerProbability": 0.993736,
       "competitive": false,
       "displayName": "Oklahoma Senate",
       "summary": "Special election with Republicans at 99% in the current forecast.",
-      "tippingPower": 0.005923001318701318,
-      "demTippingPower": 0.000325,
-      "repTippingPower": 0.132475,
+      "tippingPower": 0.005824346355080222,
+      "demTippingPower": 0.0002,
+      "repTippingPower": 0.131625,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -32315,10 +32326,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.0074399999999999996
-        },
         {
           "date": "2026-07-05",
           "dem": 0.007368
@@ -33034,13 +33041,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.006383999999999999
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.0062640000000000005
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": -0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -33061,7 +33072,7 @@
       "nomination": 0.05,
       "independent": "none",
       "polls": [],
-      "note": "Jeff Merkley is the Democratic incumbent; the current forecast gives Democrats a 99% chance.",
+      "note": "Jeff Merkley is the Democratic incumbent; the current forecast gives Democrats a 98% chance.",
       "nationalPolling": 0.20475000000000002,
       "sourceInputs": {
         "openFec": {
@@ -33153,7 +33164,7 @@
       },
       "margin": 17.505701044625063,
       "error": 5.75,
-      "demProbability": 0.98500105,
+      "demProbability": 0.9839282,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -33250,22 +33261,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.98500105,
+      "winnerProbability": 0.9839282,
       "competitive": false,
       "displayName": "Oregon Senate",
-      "summary": "Jeff Merkley is the Democratic incumbent; the current forecast gives Democrats a 99% chance.",
-      "tippingPower": 0.013958603118424343,
-      "demTippingPower": 0.12725,
-      "repTippingPower": 0.00035,
+      "summary": "Jeff Merkley is the Democratic incumbent; the current forecast gives Democrats a 98% chance.",
+      "tippingPower": 0.014503575617563677,
+      "demTippingPower": 0.12775,
+      "repTippingPower": 0.0004,
       "uncertaintyBadges": [
         "thin polling"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9870719
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9867475499999999
@@ -33981,13 +33988,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.98500105
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.9839282
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -0.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -34009,7 +34020,7 @@
       "independent": "none",
       "polls": [
         {
-          "days": -60,
+          "days": -61,
           "margin": 31,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=2014&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -34022,7 +34033,7 @@
           "weight": 1.06
         },
         {
-          "days": -72,
+          "days": -73,
           "margin": 23,
           "source": "270toWin",
           "pollster": "<a href=\"https://salve.edu/news/news-listing/pell-center-survey-foulkes-leads-governors-race-11-points-lieutenant-governor-contest-deadlocked\" target=\"_blank\">Embold Research</a>",
@@ -34035,7 +34046,7 @@
           "weight": 1.06
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": 34,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.wpri.com/news/elections/5p-wpri-emerson-poll-story/\" target=\"_blank\">Emerson College</a>",
@@ -34048,7 +34059,7 @@
           "weight": 1.06
         },
         {
-          "days": -98,
+          "days": -99,
           "margin": 20,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=2008&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -34061,7 +34072,7 @@
           "weight": 0.72
         },
         {
-          "days": -127,
+          "days": -128,
           "margin": 20,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1989&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -34074,7 +34085,7 @@
           "weight": 0.72
         },
         {
-          "days": -184,
+          "days": -185,
           "margin": 17,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1970&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -34087,7 +34098,7 @@
           "weight": 0.72
         },
         {
-          "days": -252,
+          "days": -253,
           "margin": 18,
           "source": "270toWin",
           "pollster": "<a href=\"https://scholars.unh.edu/cgi/viewcontent.cgi?article=1945&context=survey_center_polls\" target=\"_blank\">Univ. of New Hampshire</a>",
@@ -34234,16 +34245,16 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": 18.42310771426581,
+      "margin": 18.423438179731193,
       "error": 5.8999999999999995,
-      "demProbability": 0.9873213999999999,
-      "pollMargin": -1.4057914444036639,
+      "demProbability": 0.98699705,
+      "pollMargin": -1.405791444403663,
       "pollSignal": {
-        "margin": -1.4057914444036639,
-        "totalWeight": 2.116439824125384,
+        "margin": -1.405791444403663,
+        "totalWeight": 2.1002023840634485,
         "pollCount": 7,
         "pollsters": 7,
-        "blendWeight": 0.21515110707262425
+        "blendWeight": 0.2149160327543843
       },
       "inputQuality": {
         "score": 79,
@@ -34335,22 +34346,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.9873213999999999,
+      "winnerProbability": 0.98699705,
       "competitive": false,
       "displayName": "Rhode Island Senate",
       "summary": "Jack Reed is the Democratic incumbent; the current forecast gives Democrats a 99% chance.",
-      "tippingPower": 0.012843633308511095,
-      "demTippingPower": 0.127325,
-      "repTippingPower": 0.000225,
+      "tippingPower": 0.013078664715836016,
+      "demTippingPower": 0.1279,
+      "repTippingPower": 0.000375,
       "uncertaintyBadges": [
         "primary unresolved"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.99308485
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9925609000000001
@@ -35066,13 +35073,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.9873213999999999
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.98699705
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": 0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -35174,7 +35185,7 @@
       },
       "margin": -9.96018421238084,
       "error": 8.75,
-      "demProbability": 0.162096,
+      "demProbability": 0.16068,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -35283,13 +35294,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.837904,
+      "winnerProbability": 0.8393200000000001,
       "competitive": false,
       "displayName": "South Carolina Senate",
       "summary": "Lindsey Graham is the Republican incumbent; the current forecast gives Republicans a 84% chance.",
-      "tippingPower": 0.05565028827580668,
-      "demTippingPower": 0.018625,
-      "repTippingPower": 0.11865,
+      "tippingPower": 0.05548378068889404,
+      "demTippingPower": 0.019675,
+      "repTippingPower": 0.117675,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -35297,10 +35308,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.17124
-        },
         {
           "date": "2026-07-05",
           "dem": 0.17210399999999998
@@ -36016,13 +36023,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.162096
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.16068
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -2.1,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.1,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -36124,7 +36135,7 @@
       },
       "margin": -20.133521250364804,
       "error": 7.75,
-      "demProbability": 0.018576,
+      "demProbability": 0.018864,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -36214,13 +36225,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.981424,
+      "winnerProbability": 0.981136,
       "competitive": false,
       "displayName": "South Dakota Senate",
       "summary": "Mike Rounds is the Republican incumbent; the current forecast gives Republicans a 98% chance.",
-      "tippingPower": 0.01005454597426293,
-      "demTippingPower": 0.001,
-      "repTippingPower": 0.131975,
+      "tippingPower": 0.010048802763385335,
+      "demTippingPower": 0.001075,
+      "repTippingPower": 0.130825,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -36229,10 +36240,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.019535999999999998
-        },
         {
           "date": "2026-07-05",
           "dem": 0.020208
@@ -36948,13 +36955,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.018576
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.018864
         }
       ],
       "movement": {
-        "sinceLastRun": 0.1,
-        "sinceWeek": -0.4,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0,
+        "sinceWeek": 0.1,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -37056,7 +37067,7 @@
       },
       "margin": -18.308823751000897,
       "error": 6.970000000000001,
-      "demProbability": 0.022368,
+      "demProbability": 0.020544,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -37157,13 +37168,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.9776320000000001,
+      "winnerProbability": 0.979456,
       "competitive": false,
       "displayName": "Tennessee Senate",
       "summary": "Bill Hagerty is the Republican incumbent; the current forecast gives Republicans a 98% chance.",
-      "tippingPower": 0.011018036003761543,
-      "demTippingPower": 0.001,
-      "repTippingPower": 0.13205,
+      "tippingPower": 0.010479730119018324,
+      "demTippingPower": 0.000825,
+      "repTippingPower": 0.1311,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -37171,10 +37182,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.024023999999999997
-        },
         {
           "date": "2026-07-05",
           "dem": 0.025344
@@ -37890,13 +37897,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.022368
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.020544
         }
       ],
       "movement": {
-        "sinceLastRun": 0.2,
-        "sinceWeek": -0.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": -0.2,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -37934,7 +37945,7 @@
           46
         ],
         {
-          "days": -59,
+          "days": -60,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and\" target=\"_blank\">Emerson College</a>",
@@ -37947,7 +37958,7 @@
           "weight": 1.06
         },
         {
-          "days": -59,
+          "days": -60,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://researchco.ca/2026/11/02/midterms-2026-two/\" target=\"_blank\">ResearchCo</a>",
@@ -37960,7 +37971,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/11/TX-Midterms-Report-1101.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -37973,7 +37984,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 7,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -37986,7 +37997,7 @@
           "weight": 1.06
         },
         {
-          "days": -60,
+          "days": -61,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_tx_20261026_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -37999,7 +38010,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://kstrat.net/press/texas-2026-senate-governor-talarico-leads-paxton-october\" target=\"_blank\">Kreate Strategies</a>",
@@ -38012,7 +38023,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.dataforprogress.org/blog/2026/10/30/democratic-senate-candidates-lead-in-maine-michigan-and-texas\" target=\"_blank\">Data for Progress</a>",
@@ -38025,7 +38036,7 @@
           "weight": 1.06
         },
         {
-          "days": -62,
+          "days": -63,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five\" target=\"_blank\">Quantus Insights</a>",
@@ -38038,7 +38049,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-29/\" target=\"_blank\">ActiVote</a>",
@@ -38051,7 +38062,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view\" target=\"_blank\">A2 Insights</a>",
@@ -38064,7 +38075,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.documentcloud.org/documents/28856724-cnn-poll-conducted-by-ssrs-texas-october/\" target=\"_blank\">CNN / SSRS</a>",
@@ -38077,7 +38088,7 @@
           "weight": 1.06
         },
         {
-          "days": -63,
+          "days": -64,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/67aa7aa3e284b002cd6a420e/t/6ae28aaadbf6636957aa51e7/1793231530759/TSUStatewideOct2026.pdf\" target=\"_blank\">Texas Southern University</a>",
@@ -38090,7 +38101,7 @@
           "weight": 1.06
         },
         {
-          "days": -65,
+          "days": -66,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.univision.com/noticias/politica/poll-univision-texas-latinos\" target=\"_blank\">N+ Univision</a>",
@@ -38103,7 +38114,7 @@
           "weight": 1.06
         },
         {
-          "days": -69,
+          "days": -70,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Texas_Report_D8A925D0.pdf\" target=\"_blank\">Verasight</a>",
@@ -38116,7 +38127,7 @@
           "weight": 0.72
         },
         {
-          "days": -69,
+          "days": -70,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspublicopinionresearch.substack.com/p/october-poll-in-texas-general-election\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38129,7 +38140,7 @@
           "weight": 0.72
         },
         {
-          "days": -70,
+          "days": -71,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/texas-2026-poll-toss-up/\" target=\"_blank\">Emerson College</a>",
@@ -38142,7 +38153,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october\" target=\"_blank\">New River / GSG</a>",
@@ -38155,7 +38166,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-21/\" target=\"_blank\">ActiVote</a>",
@@ -38168,7 +38179,7 @@
           "weight": 0.72
         },
         {
-          "days": -71,
+          "days": -72,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_texas_topline_october-21-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -38181,7 +38192,7 @@
           "weight": 0.72
         },
         {
-          "days": -73,
+          "days": -74,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.uh.edu/hobby/texas2026/index.php\" target=\"_blank\">University of Houston Hobby School</a>",
@@ -38194,7 +38205,7 @@
           "weight": 0.72
         },
         {
-          "days": -74,
+          "days": -75,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.cbsnews.com/news/texas-senate-talarico-paxton-poll/\" target=\"_blank\">YouGov</a>",
@@ -38207,7 +38218,7 @@
           "weight": 0.72
         },
         {
-          "days": -76,
+          "days": -77,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -38220,7 +38231,7 @@
           "weight": 0.72
         },
         {
-          "days": -77,
+          "days": -78,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-14/\" target=\"_blank\">ActiVote</a>",
@@ -38233,7 +38244,7 @@
           "weight": 0.72
         },
         {
-          "days": -78,
+          "days": -79,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspolitics.utexas.edu/blog/latest-ut-texas-politics-poll-finds-historic-levels-of-competition-in-texas-midterm-elections\" target=\"_blank\">YouGov</a>",
@@ -38246,7 +38257,7 @@
           "weight": 0.72
         },
         {
-          "days": -78,
+          "days": -79,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-october-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -38259,7 +38270,7 @@
           "weight": 0.72
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/texas-senate-paxton-and-talarico-in-a-near-tie\" target=\"_blank\">Quantus Insights</a>",
@@ -38272,7 +38283,7 @@
           "weight": 0.72
         },
         {
-          "days": -79,
+          "days": -80,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://reconmr.com/wp-content/uploads/2026/10/TXP004-October-Press-Release.pdf\" target=\"_blank\">Siena College</a>",
@@ -38285,7 +38296,7 @@
           "weight": 0.72
         },
         {
-          "days": -82,
+          "days": -83,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/news/tx-senate-gen-1009/\" target=\"_blank\">Trafalgar Group</a>",
@@ -38298,7 +38309,7 @@
           "weight": 0.72
         },
         {
-          "days": -84,
+          "days": -85,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.uml.edu/news/press-releases/2026/10092026-texas-poll.aspx\" target=\"_blank\">UMass Lowell</a>",
@@ -38311,7 +38322,7 @@
           "weight": 0.72
         },
         {
-          "days": -85,
+          "days": -86,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://static01.nyt.com/newsgraphics/documenttools/b31cf2744465b8b7/1a8b655b-full.pdf\" target=\"_blank\">Guidant Polling</a>",
@@ -38324,7 +38335,7 @@
           "weight": 0.72
         },
         {
-          "days": -86,
+          "days": -87,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_tx_20260921_lv.pdf\" target=\"_blank\">YouGov</a>",
@@ -38337,7 +38348,7 @@
           "weight": 0.72
         },
         {
-          "days": -89,
+          "days": -90,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-texas-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -38350,7 +38361,7 @@
           "weight": 0.72
         },
         {
-          "days": -91,
+          "days": -92,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.foxnews.com/politics/fox-news-poll-its-lone-star-senate-showdown-between-talarico-paxton\" target=\"_blank\">Fox News</a>",
@@ -38363,7 +38374,7 @@
           "weight": 0.72
         },
         {
-          "days": -97,
+          "days": -98,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/drive/folders/13cuo-RmgLlPwEngLCglf-N5KUH5jj2Pn\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38376,7 +38387,7 @@
           "weight": 0.72
         },
         {
-          "days": -99,
+          "days": -100,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-september-2026/\" target=\"_blank\">Marist Poll</a>",
@@ -38389,7 +38400,7 @@
           "weight": 0.72
         },
         {
-          "days": -100,
+          "days": -101,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/67aa7aa3e284b002cd6a420e/t/6ab15cb39e4cc420b9ef07f5/1790008500236/TSUSept2026_TXStatewideRaces.pdf\" target=\"_blank\">Texas Southern University</a>",
@@ -38402,7 +38413,7 @@
           "weight": 0.72
         },
         {
-          "days": -104,
+          "days": -105,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/TX-Midterms-Full-Report-0918.pdf\" target=\"_blank\">Trafalgar Group</a>",
@@ -38415,7 +38426,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/texas-2026-poll-talarico-and-paxton-in-dead-heat-abbott-maintains-edge/\" target=\"_blank\">Emerson College</a>",
@@ -38428,7 +38439,7 @@
           "weight": 0.72
         },
         {
-          "days": -105,
+          "days": -106,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://reconmr.com/wp-content/uploads/2026/09/ReconMR-Texas-Poll-September-Crosstabs.pdf\" target=\"_blank\">Siena College</a>",
@@ -38441,7 +38452,7 @@
           "weight": 0.72
         },
         {
-          "days": -107,
+          "days": -108,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://s3.documentcloud.org/documents/28623723/tx926allvoterresults.pdf\" target=\"_blank\">Mason-Dixon</a>",
@@ -38454,7 +38465,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://insideradvantage.com/top-line-tabs-texas/\" target=\"_blank\">InsiderAdvantage</a>",
@@ -38467,7 +38478,7 @@
           "weight": 0.72
         },
         {
-          "days": -112,
+          "days": -113,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-survey-texas.doi.10.26419-2fres.01065.028.pdf\" target=\"_blank\">AARP</a>",
@@ -38480,7 +38491,7 @@
           "weight": 0.72
         },
         {
-          "days": -113,
+          "days": -114,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.univision.com/noticias/politica/poll-univision-texas-2026\" target=\"_blank\">N+ Univision</a>",
@@ -38493,7 +38504,7 @@
           "weight": 0.72
         },
         {
-          "days": -120,
+          "days": -121,
           "margin": 1,
           "source": "270toWin",
           "pollster": "<a href=\"https://overtoninsights.com/wp-content/uploads/2026/08/Overton_Insights_Texas_Public_Policy_Foundation_Toplines_and_Demographics-2.pdf\" target=\"_blank\">Overton Insights</a>",
@@ -38506,7 +38517,7 @@
           "weight": 0.72
         },
         {
-          "days": -126,
+          "days": -127,
           "margin": 6,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspublicopinionresearch.substack.com/p/new-poll-in-texas-general-election\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38519,7 +38530,7 @@
           "weight": 0.72
         },
         {
-          "days": -128,
+          "days": -129,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspolitics.utexas.edu/files/202608_POLL_TOPLINE-c5d4ba53.pdf\" target=\"_blank\">University of Texas</a>",
@@ -38532,7 +38543,7 @@
           "weight": 0.72
         },
         {
-          "days": -140,
+          "days": -141,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/\" target=\"_blank\">Emerson College</a>",
@@ -38545,7 +38556,7 @@
           "weight": 0.72
         },
         {
-          "days": -146,
+          "days": -147,
           "margin": 4,
           "source": "270toWin",
           "pollster": "<a href=\"/uploads/txp002-texas-pulse-texas-a-m-bush-school-crosstabs.pdf\" target=\"_blank\">Texas Pulse Poll</a>",
@@ -38558,7 +38569,7 @@
           "weight": 0.72
         },
         {
-          "days": -149,
+          "days": -150,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://bloximages.chicago2.vip.townnews.com/thetexan.news/content/tncms/assets/v3/editorial/f/44/f4416f76-862d-4cea-944d-01d697865b46/6a71dc61c9bca.pdf.pdf\" target=\"_blank\">Texas Southern University</a>",
@@ -38571,7 +38582,7 @@
           "weight": 0.72
         },
         {
-          "days": -154,
+          "days": -155,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/fox_july-23-27-2026_texas_topline_july-30-release.pdf\" target=\"_blank\">Fox News</a>",
@@ -38584,7 +38595,7 @@
           "weight": 0.72
         },
         {
-          "days": -156,
+          "days": -157,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspublicopinionresearch.substack.com/p/new-poll-james-talaricos-lead-over\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38597,7 +38608,7 @@
           "weight": 0.72
         },
         {
-          "days": -184,
+          "days": -185,
           "margin": 2,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/16hlQhGNlhHYtjMQsng-0sU06UourCYhQ/view\" target=\"_blank\">A2 Insights</a>",
@@ -38610,7 +38621,7 @@
           "weight": 0.72
         },
         {
-          "days": -184,
+          "days": -185,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.nytimes.com/interactive/2026/06/30/polls/times-siena-texas-poll-toplines.html\" target=\"_blank\">Siena College</a>",
@@ -38623,7 +38634,7 @@
           "weight": 0.72
         },
         {
-          "days": -191,
+          "days": -192,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspolitics.utexas.edu/blog/june-poll-finds-a-competitive-u-s-senate-race-in-texas-amid-continuing-economic-concerns-data-center-backlash\" target=\"_blank\">University of Texas</a>",
@@ -38636,7 +38647,7 @@
           "weight": 0.72
         },
         {
-          "days": -205,
+          "days": -206,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://reconmr.com/wp-content/uploads/2026/06/TXPLV-Crosstabs-1.pdf\" target=\"_blank\">Texas Pulse Poll</a>",
@@ -38649,7 +38660,7 @@
           "weight": 0.72
         },
         {
-          "days": -209,
+          "days": -210,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://quantusinsights.org/f/texas-republicans-lead-statewide-senate-race-starts-close\" target=\"_blank\">Quantus Insights</a>",
@@ -38662,7 +38673,7 @@
           "weight": 0.72
         },
         {
-          "days": -216,
+          "days": -217,
           "margin": 3,
           "source": "270toWin",
           "pollster": "<a href=\"https://drive.google.com/file/d/1FWt8RaD9e2sd2Dppc9zAy-xzGcIVSc1O/view\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38675,7 +38686,7 @@
           "weight": 0.72
         },
         {
-          "days": -227,
+          "days": -228,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://static1.squarespace.com/static/67aa7aa3e284b002cd6a420e/t/6a0addffcba58d0751053542/1779097087749/TSUTexasNov2026.pdf\" target=\"_blank\">Texas Southern University</a>",
@@ -38688,7 +38699,7 @@
           "weight": 0.72
         },
         {
-          "days": -246,
+          "days": -247,
           "margin": 8,
           "source": "270toWin",
           "pollster": "<a href=\"https://texaspolitics.utexas.edu/files/202604_POLL_TOPLINES-1d319c0b.pdf\" target=\"_blank\">University of Texas</a>",
@@ -38701,7 +38712,7 @@
           "weight": 0.72
         },
         {
-          "days": -247,
+          "days": -248,
           "margin": 5,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.texastribune.org/wp-content/uploads/2026/04/TPOR-April-2026-TXSEN-poll-1.pdf\" target=\"_blank\">Texas Public Opinion Research</a>",
@@ -38714,7 +38725,7 @@
           "weight": 0.72
         },
         {
-          "days": -325,
+          "days": -326,
           "margin": -2,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.uh.edu/hobby/primary2026/senate.pdf\" target=\"_blank\">Univ. of Houston</a>",
@@ -38727,7 +38738,7 @@
           "weight": 0.72
         },
         {
-          "days": -350,
+          "days": -351,
           "margin": 0,
           "source": "270toWin",
           "pollster": "<a href=\"https://emersoncollegepolling.com/texas-2026-poll/\" target=\"_blank\">Emerson College</a>",
@@ -38740,7 +38751,7 @@
           "weight": 0.72
         },
         {
-          "days": -448,
+          "days": -449,
           "margin": -3,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.documentcloud.org/documents/26183203-election2026/\" target=\"_blank\">Univ. of Houston - Texas Southern U.</a>",
@@ -38753,7 +38764,7 @@
           "weight": 0.72
         },
         {
-          "days": -457,
+          "days": -458,
           "margin": -1,
           "source": "270toWin",
           "pollster": "<a href=\"https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/political-science/files/topline-report-of-texas-voters-revised-september-2025.pdf\" target=\"_blank\">Univ. of Texas - Tyler</a>",
@@ -38912,13 +38923,13 @@
           "Age shares are a separate turnout overlay and are not added to race/education shares."
         ]
       },
-      "margin": -0.584912481237031,
+      "margin": -0.5852650925681717,
       "error": 6.5,
-      "demProbability": 0.45527999999999996,
-      "pollMargin": 2.5652199280513734,
+      "demProbability": 0.459504,
+      "pollMargin": 2.563617149273462,
       "pollSignal": {
-        "margin": 2.5652199280513734,
-        "totalWeight": 21.153925626099493,
+        "margin": 2.563617149273462,
+        "totalWeight": 20.99734602930085,
         "pollCount": 68,
         "pollsters": 68,
         "blendWeight": 0.22
@@ -39038,22 +39049,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.5447200000000001,
+      "winnerProbability": 0.540496,
       "competitive": true,
       "displayName": "Texas Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.23557954792802707,
-      "demTippingPower": 0.068575,
-      "repTippingPower": 0.074775,
+      "tippingPower": 0.24027304157981547,
+      "demTippingPower": 0.0715,
+      "repTippingPower": 0.0746,
       "uncertaintyBadges": [
         "near toss-up"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.461928
-        },
         {
           "date": "2026-07-05",
           "dem": 0.462288
@@ -39769,13 +39776,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.45527999999999996
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.459504
         }
       ],
       "movement": {
-        "sinceLastRun": 0,
-        "sinceWeek": -4.3,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.4,
+        "sinceWeek": 0.3,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -39877,7 +39888,7 @@
       },
       "margin": 12.247420102423268,
       "error": 8.12,
-      "demProbability": 0.8998965999999999,
+      "demProbability": 0.9010443,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -39972,13 +39983,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "D",
-      "winnerProbability": 0.8998965999999999,
+      "winnerProbability": 0.9010443,
       "competitive": false,
       "displayName": "Virginia Senate",
       "summary": "Mark Warner is the Democratic incumbent; the current forecast gives Democrats a 90% chance.",
-      "tippingPower": 0.035116124611398056,
-      "demTippingPower": 0.121175,
-      "repTippingPower": 0.008825,
+      "tippingPower": 0.03501039984465077,
+      "demTippingPower": 0.121925,
+      "repTippingPower": 0.00835,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -39986,10 +39997,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.9122718000000001
-        },
         {
           "date": "2026-07-05",
           "dem": 0.9124714
@@ -40705,13 +40712,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.8998965999999999
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.9010443
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -1.7,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": -0.3,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -40824,7 +40835,7 @@
       },
       "margin": -21.607907221330734,
       "error": 5.75,
-      "demProbability": 0.004272,
+      "demProbability": 0.004463999999999999,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -40923,22 +40934,18 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.995728,
+      "winnerProbability": 0.995536,
       "competitive": false,
       "displayName": "West Virginia Senate",
       "summary": "Shelley Moore Capito is the Republican incumbent; the current forecast gives Republicans a 100% chance.",
-      "tippingPower": 0.0048466865305481,
-      "demTippingPower": 0.000075,
-      "repTippingPower": 0.132625,
+      "tippingPower": 0.004914727782591147,
+      "demTippingPower": 0.000025,
+      "repTippingPower": 0.131625,
       "uncertaintyBadges": [
         "thin polling"
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.005208
-        },
         {
           "date": "2026-07-05",
           "dem": 0.004776
@@ -41654,13 +41661,17 @@
         {
           "date": "2026-12-31",
           "dem": 0.004272
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.004463999999999999
         }
       ],
       "movement": {
         "sinceLastRun": 0,
-        "sinceWeek": -0.2,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     },
@@ -41762,7 +41773,7 @@
       },
       "margin": -24.088858963912642,
       "error": 6.9,
-      "demProbability": 0.0036479999999999998,
+      "demProbability": 0.0044399999999999995,
       "pollMargin": null,
       "pollSignal": null,
       "inputQuality": {
@@ -41857,13 +41868,13 @@
       },
       "extraCandidateDemographicPulls": [],
       "winnerParty": "R",
-      "winnerProbability": 0.996352,
+      "winnerProbability": 0.99556,
       "competitive": false,
       "displayName": "Wyoming Senate",
       "summary": "Open-seat race with a Republican edge in the current forecast.",
-      "tippingPower": 0.0044793081109804084,
-      "demTippingPower": 0.000025,
-      "repTippingPower": 0.13265,
+      "tippingPower": 0.004905280597792319,
+      "demTippingPower": 0.000175,
+      "repTippingPower": 0.131575,
       "uncertaintyBadges": [
         "thin polling",
         "primary unresolved",
@@ -41871,10 +41882,6 @@
       ],
       "movementDrivers": [],
       "history": [
-        {
-          "date": "2026-07-04",
-          "dem": 0.0047279999999999996
-        },
         {
           "date": "2026-07-05",
           "dem": 0.0059039999999999995
@@ -42590,222 +42597,225 @@
         {
           "date": "2026-12-31",
           "dem": 0.0036479999999999998
+        },
+        {
+          "date": "2027-01-01",
+          "dem": 0.0044399999999999995
         }
       ],
       "movement": {
-        "sinceLastRun": -0.1,
-        "sinceWeek": -0.1,
-        "previousDate": "2026-12-30",
-        "weekDate": "2026-12-24"
+        "sinceLastRun": 0.1,
+        "sinceWeek": 0,
+        "previousDate": "2026-12-31",
+        "weekDate": "2026-12-25"
       },
       "extraHistory": []
     }
   ],
-  "demControlProbability": 0.4709,
-  "repControlProbability": 0.5291,
+  "demControlProbability": 0.472375,
+  "repControlProbability": 0.527625,
   "medianSeats": 50,
   "seatCounts": {
     "36": 1,
     "37": 3,
-    "38": 5,
-    "39": 24,
+    "38": 12,
+    "39": 19,
     "40": 48,
-    "41": 76,
-    "42": 190,
-    "43": 363,
-    "44": 678,
-    "45": 1145,
-    "46": 1924,
-    "47": 2761,
-    "48": 3867,
-    "49": 4773,
-    "50": 5306,
-    "51": 5098,
-    "52": 4550,
-    "53": 3523,
-    "54": 2380,
-    "55": 1417,
-    "56": 874,
-    "57": 485,
-    "58": 237,
-    "59": 141,
-    "60": 55,
-    "61": 41,
-    "62": 19,
-    "63": 4,
+    "41": 87,
+    "42": 207,
+    "43": 317,
+    "44": 626,
+    "45": 1176,
+    "46": 1959,
+    "47": 2798,
+    "48": 3836,
+    "49": 4750,
+    "50": 5266,
+    "51": 5120,
+    "52": 4432,
+    "53": 3606,
+    "54": 2390,
+    "55": 1512,
+    "56": 845,
+    "57": 459,
+    "58": 267,
+    "59": 124,
+    "60": 70,
+    "61": 32,
+    "62": 21,
+    "63": 6,
     "64": 7,
     "65": 3,
-    "66": 1,
-    "67": 1
+    "66": 1
   },
   "controlPaths": {
     "dem": {
-      "controlSimulations": 18836,
+      "controlSimulations": 18895,
       "commonWins": [
         {
           "state": "NC",
           "displayName": "North Carolina Senate",
-          "probability": 0.9877,
-          "overallProbability": 0.8848,
+          "probability": 0.9864,
+          "overallProbability": 0.8818,
           "rating": "Likely D",
-          "tippingPower": 0.094
+          "tippingPower": 0.0953
         },
         {
           "state": "VA",
           "displayName": "Virginia Senate",
-          "probability": 0.9733,
-          "overallProbability": 0.8999,
+          "probability": 0.9725,
+          "overallProbability": 0.901,
           "rating": "Likely D",
-          "tippingPower": 0.0351
+          "tippingPower": 0.035
         },
         {
           "state": "GA",
           "displayName": "Georgia Senate",
-          "probability": 0.9722,
-          "overallProbability": 0.8625,
+          "probability": 0.9715,
+          "overallProbability": 0.8627,
           "rating": "Likely D",
-          "tippingPower": 0.1152
+          "tippingPower": 0.1133
         },
         {
           "state": "NH",
           "displayName": "New Hampshire Senate",
-          "probability": 0.9496,
-          "overallProbability": 0.8304,
+          "probability": 0.9509,
+          "overallProbability": 0.832,
           "rating": "Likely D",
-          "tippingPower": 0.1001
+          "tippingPower": 0.1007
         },
         {
           "state": "MN",
           "displayName": "Minnesota Senate",
-          "probability": 0.8811,
-          "overallProbability": 0.7151,
+          "probability": 0.8827,
+          "overallProbability": 0.7166,
           "rating": "Likely D",
-          "tippingPower": 0.0564
+          "tippingPower": 0.056
         },
         {
           "state": "MI",
           "displayName": "Michigan Senate",
-          "probability": 0.8646,
-          "overallProbability": 0.6583,
+          "probability": 0.8609,
+          "overallProbability": 0.6565,
           "rating": "Tilt D",
-          "tippingPower": 0.1784
+          "tippingPower": 0.1806
         },
         {
           "state": "ME",
           "displayName": "Maine Senate",
-          "probability": 0.8327,
-          "overallProbability": 0.6698,
+          "probability": 0.83,
+          "overallProbability": 0.6692,
           "rating": "Lean D",
-          "tippingPower": 0.1426
+          "tippingPower": 0.1395
         },
         {
           "state": "OH",
           "displayName": "Ohio Senate",
-          "probability": 0.8216,
-          "overallProbability": 0.6005,
+          "probability": 0.8245,
+          "overallProbability": 0.6069,
           "rating": "Toss-up",
-          "tippingPower": 0.2555
+          "tippingPower": 0.2551
         },
         {
           "state": "TX",
           "displayName": "Texas Senate",
-          "probability": 0.7257,
-          "overallProbability": 0.4553,
+          "probability": 0.7296,
+          "overallProbability": 0.4595,
           "rating": "Tilt R",
-          "tippingPower": 0.2356
+          "tippingPower": 0.2403
         },
         {
           "state": "AK",
           "displayName": "Alaska Senate",
-          "probability": 0.6808,
-          "overallProbability": 0.4693,
+          "probability": 0.6863,
+          "overallProbability": 0.469,
           "rating": "Toss-up",
-          "tippingPower": 0.2268
+          "tippingPower": 0.2251
         }
       ]
     },
     "rep": {
-      "controlSimulations": 21164,
+      "controlSimulations": 21105,
       "commonWins": [
         {
           "state": "KS",
           "displayName": "Kansas Senate",
-          "probability": 0.9668,
-          "overallProbability": 0.8868,
+          "probability": 0.9652,
+          "overallProbability": 0.8857,
           "rating": "Likely R",
-          "tippingPower": 0.0391
+          "tippingPower": 0.0387
         },
         {
           "state": "SC",
           "displayName": "South Carolina Senate",
-          "probability": 0.9421,
-          "overallProbability": 0.8379,
+          "probability": 0.9428,
+          "overallProbability": 0.8393,
           "rating": "Likely R",
-          "tippingPower": 0.0557
+          "tippingPower": 0.0555
         },
         {
           "state": "IA",
           "displayName": "Iowa Senate",
-          "probability": 0.9064,
-          "overallProbability": 0.7585,
+          "probability": 0.9071,
+          "overallProbability": 0.7611,
           "rating": "Lean R",
-          "tippingPower": 0.0914
+          "tippingPower": 0.0908
         },
         {
           "state": "MT",
           "displayName": "Montana Senate",
-          "probability": 0.9029,
-          "overallProbability": 0.7746,
+          "probability": 0.9062,
+          "overallProbability": 0.7738,
           "rating": "Lean R",
-          "tippingPower": 0.0791
+          "tippingPower": 0.0795
         },
         {
           "state": "NE",
           "displayName": "Nebraska Senate",
-          "probability": 0.8805,
-          "overallProbability": 0.7165,
+          "probability": 0.8783,
+          "overallProbability": 0.7148,
           "rating": "Lean R",
-          "tippingPower": 0.0922
+          "tippingPower": 0.0926
         },
         {
           "state": "TX",
           "displayName": "Texas Senate",
-          "probability": 0.7495,
-          "overallProbability": 0.5447,
+          "probability": 0.746,
+          "overallProbability": 0.5405,
           "rating": "Tilt R",
-          "tippingPower": 0.2356
+          "tippingPower": 0.2403
         },
         {
           "state": "AK",
           "displayName": "Alaska Senate",
-          "probability": 0.682,
-          "overallProbability": 0.5307,
+          "probability": 0.6885,
+          "overallProbability": 0.531,
           "rating": "Toss-up",
-          "tippingPower": 0.2268
+          "tippingPower": 0.2251
         },
         {
           "state": "OH",
           "displayName": "Ohio Senate",
-          "probability": 0.579,
-          "overallProbability": 0.3995,
+          "probability": 0.5704,
+          "overallProbability": 0.3931,
           "rating": "Toss-up",
-          "tippingPower": 0.2555
+          "tippingPower": 0.2551
         },
         {
           "state": "MI",
           "displayName": "Michigan Senate",
-          "probability": 0.5064,
-          "overallProbability": 0.3417,
+          "probability": 0.5077,
+          "overallProbability": 0.3435,
           "rating": "Tilt D",
-          "tippingPower": 0.1784
+          "tippingPower": 0.1806
         },
         {
           "state": "ME",
           "displayName": "Maine Senate",
-          "probability": 0.4559,
-          "overallProbability": 0.3302,
+          "probability": 0.4554,
+          "overallProbability": 0.3308,
           "rating": "Lean D",
-          "tippingPower": 0.1426
+          "tippingPower": 0.1395
         }
       ]
     }
